@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.11.28
+## Updated on 2026.11.29
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **769**
-- Recent 30 days: **68**
-- Older than 30 days: **701**
+- Recent 30 days: **64**
+- Older than 30 days: **705**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -86,15 +86,15 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-30**|**Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective**|stat.ML, cs.IT, cs.LG, math.OC|[2610.41903v1](http://arxiv.org/abs/2610.41903v1)|null|
 |**2026-10-30**|**Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning**|cs.LG, cs.CL|[2610.41518v1](http://arxiv.org/abs/2610.41518v1)|null|
 |**2026-10-30**|**TRIDENT and SHAKTI: A Framework and Benchmark for Hindi AI-Text Detection**|cs.AI, cs.CL|[2610.41232v1](http://arxiv.org/abs/2610.41232v1)|null|
-|**2026-10-29**|**How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates**|cs.CL, cs.AI, cs.LG|[2610.40516v1](http://arxiv.org/abs/2610.40516v1)|null|
-|**2026-10-29**|**Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**|cs.CL|[2610.40233v1](http://arxiv.org/abs/2610.40233v1)|null|
-|**2026-10-29**|**Efficient Learning of Mechanism Designs and Compositionality**|cs.AI, cs.CE|[2610.40005v1](http://arxiv.org/abs/2610.40005v1)|null|
-|**2026-10-29**|**Reading-Level Verification of Kanji Words in Japanese Financial Speech Synthesis**|cs.SD, cs.CL, eess.AS|[2610.39168v1](http://arxiv.org/abs/2610.39168v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-10-29**|**How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates**|cs.CL, cs.AI, cs.LG|[2610.40516v1](http://arxiv.org/abs/2610.40516v1)|null|
+|**2026-10-29**|**Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**|cs.CL|[2610.40233v1](http://arxiv.org/abs/2610.40233v1)|null|
+|**2026-10-29**|**Efficient Learning of Mechanism Designs and Compositionality**|cs.AI, cs.CE|[2610.40005v1](http://arxiv.org/abs/2610.40005v1)|null|
+|**2026-10-29**|**Reading-Level Verification of Kanji Words in Japanese Financial Speech Synthesis**|cs.SD, cs.CL, eess.AS|[2610.39168v1](http://arxiv.org/abs/2610.39168v1)|null|
 |**2026-10-28**|**What to randomize matters: a controlled study of volume, axis and representation in low-data molecular generation**|cs.LG, cs.CE, cs.CL, q-bio.BM, q-bio.QM|[2610.38835v1](http://arxiv.org/abs/2610.38835v1)|null|
 |**2026-10-27**|**Statistical Detection of Positional Bias in LLM-Based Recommender Systems: Methodologies and Empirical Evidence**|cs.IR, cs.AI|[2610.37962v1](http://arxiv.org/abs/2610.37962v1)|null|
 |**2026-10-27**|**Aligning Large Language Models for Safety in African Languages: A Case Study of Hausa**|cs.CL, cs.AI|[2610.37245v1](http://arxiv.org/abs/2610.37245v1)|null|
