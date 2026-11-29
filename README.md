@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **769**
-- Recent 30 days: **64**
-- Older than 30 days: **705**
+- Recent 30 days: **60**
+- Older than 30 days: **709**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -82,15 +82,15 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-31**|**ArSciKids: Arabic Curriculum-Aligned Datasets for Scientific Experiment and Multiple-Choice Question Generation in Primary Education**|cs.CL, cs.AI, cs.LG|[2611.01191v1](http://arxiv.org/abs/2611.01191v1)|null|
 |**2026-10-31**|**Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation**|cs.CL, cs.AI|[2611.01065v1](http://arxiv.org/abs/2611.01065v1)|null|
 |**2026-10-31**|**Labadain-MedQA: A Tetun Medical QA Dataset for Fine-Tuning and Evaluating Large Language Models**|cs.CL, cs.AI|[2611.00935v2](http://arxiv.org/abs/2611.00935v2)|**[code](https://github.com/labadain/labadain-medqa)**|
-|**2026-10-30**|**A generative foundation model for computational brain imaging**|cs.AI|[2611.00265v1](http://arxiv.org/abs/2611.00265v1)|null|
-|**2026-10-30**|**Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective**|stat.ML, cs.IT, cs.LG, math.OC|[2610.41903v1](http://arxiv.org/abs/2610.41903v1)|null|
-|**2026-10-30**|**Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning**|cs.LG, cs.CL|[2610.41518v1](http://arxiv.org/abs/2610.41518v1)|null|
-|**2026-10-30**|**TRIDENT and SHAKTI: A Framework and Benchmark for Hindi AI-Text Detection**|cs.AI, cs.CL|[2610.41232v1](http://arxiv.org/abs/2610.41232v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-10-30**|**A generative foundation model for computational brain imaging**|cs.AI|[2611.00265v1](http://arxiv.org/abs/2611.00265v1)|null|
+|**2026-10-30**|**Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective**|stat.ML, cs.IT, cs.LG, math.OC|[2610.41903v1](http://arxiv.org/abs/2610.41903v1)|null|
+|**2026-10-30**|**Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning**|cs.LG, cs.CL|[2610.41518v1](http://arxiv.org/abs/2610.41518v1)|null|
+|**2026-10-30**|**TRIDENT and SHAKTI: A Framework and Benchmark for Hindi AI-Text Detection**|cs.AI, cs.CL|[2610.41232v1](http://arxiv.org/abs/2610.41232v1)|null|
 |**2026-10-29**|**How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates**|cs.CL, cs.AI, cs.LG|[2610.40516v1](http://arxiv.org/abs/2610.40516v1)|null|
 |**2026-10-29**|**Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**|cs.CL|[2610.40233v1](http://arxiv.org/abs/2610.40233v1)|null|
 |**2026-10-29**|**Efficient Learning of Mechanism Designs and Compositionality**|cs.AI, cs.CE|[2610.40005v1](http://arxiv.org/abs/2610.40005v1)|null|
