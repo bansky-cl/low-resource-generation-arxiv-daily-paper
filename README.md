@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.01
+## Updated on 2026.12.02
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **775**
-- Recent 30 days: **63**
-- Older than 30 days: **712**
+- Recent 30 days: **62**
+- Older than 30 days: **713**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -84,12 +84,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-02**|**Decision Transformer with Task-Aware Representations for Offline Meta-Reinforcement Learning**|cs.LG|[2611.04010v1](http://arxiv.org/abs/2611.04010v1)|null|
 |**2026-11-02**|**Variable names provide priors: semantic grounding enables data-efficient numerical prediction by large language models**|cs.AI, cs.CL, cs.LG|[2611.02637v1](http://arxiv.org/abs/2611.02637v1)|null|
 |**2026-11-02**|**SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding**|cs.CV, cs.CL, cs.LG|[2611.02581v1](http://arxiv.org/abs/2611.02581v1)|**[code](https://github.com/CMME-Lab/SMILE)**|
-|**2026-11-01**|**To Align Long, Plan Short: Simulating Diverse Profile-Aligned Students by Realizing Short-Term Plans in Long-Horizon Learning Environments**|cs.AI, cs.CL, cs.CY|[2611.02002v1](http://arxiv.org/abs/2611.02002v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-01**|**To Align Long, Plan Short: Simulating Diverse Profile-Aligned Students by Realizing Short-Term Plans in Long-Horizon Learning Environments**|cs.AI, cs.CL, cs.CY|[2611.02002v1](http://arxiv.org/abs/2611.02002v1)|null|
 |**2026-10-31**|**ArSciKids: Arabic Curriculum-Aligned Datasets for Scientific Experiment and Multiple-Choice Question Generation in Primary Education**|cs.CL, cs.AI, cs.LG|[2611.01191v1](http://arxiv.org/abs/2611.01191v1)|null|
 |**2026-10-31**|**Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation**|cs.CL, cs.AI|[2611.01065v1](http://arxiv.org/abs/2611.01065v1)|null|
 |**2026-10-31**|**Labadain-MedQA: A Tetun Medical QA Dataset for Fine-Tuning and Evaluating Large Language Models**|cs.CL, cs.AI|[2611.00935v2](http://arxiv.org/abs/2611.00935v2)|**[code](https://github.com/labadain/labadain-medqa)**|
