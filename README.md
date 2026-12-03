@@ -7,21 +7,23 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.02
+## Updated on 2026.12.04
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **775**
-- Recent 30 days: **62**
-- Older than 30 days: **713**
+- Total papers in JSON: **778**
+- Recent 30 days: **57**
+- Older than 30 days: **721**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning**|cs.CL|[2612.03953v1](http://arxiv.org/abs/2612.03953v1)|null|
+|**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|cs.LG|[2612.02229v1](http://arxiv.org/abs/2612.02229v1)|null|
 |**2026-11-29**|**Mitigating Data Scarcity for Low-Resource Discourse Classification via Large Language Model-Driven Cross-Lingual Synthetic Generation**|cs.AI|[2611.39731v1](http://arxiv.org/abs/2611.39731v1)|null|
 |**2026-11-27**|**HistXLS: Cross-Lingual Text Summarization of Historical Documents**|cs.CL, cs.AI, cs.LG|[2611.37746v1](http://arxiv.org/abs/2611.37746v1)|null|
 |**2026-11-27**|**Lost in Translation, Found in Other Benchmarks: Cross-Task Transfer for Natural Language Inference**|cs.CL|[2611.37176v1](http://arxiv.org/abs/2611.37176v1)|null|
@@ -45,7 +47,7 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-18**|**Compression Effects on Low-Resource Multilingual Translation**|cs.CL|[2611.24043v1](http://arxiv.org/abs/2611.24043v1)|null|
 |**2026-11-17**|**VidRouteBench: A Benchmark for Budgeted Video-Generation Routing**|cs.CV, cs.CL|[2611.28099v2](http://arxiv.org/abs/2611.28099v2)|null|
 |**2026-11-17**|**LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese**|cs.AI, cs.IR|[2611.23454v1](http://arxiv.org/abs/2611.23454v1)|null|
-|**2026-11-17**|**MoE--LoRA Methods for Multilingual Adaptation: A Systematic Empirical Study**|cs.CL, cs.LG|[2611.23158v2](http://arxiv.org/abs/2611.23158v2)|null|
+|**2026-11-17**|**MoE--LoRA Methods for Multilingual Adaptation: A Systematic Empirical Study**|cs.CL, cs.LG|[2611.23158v3](http://arxiv.org/abs/2611.23158v3)|null|
 |**2026-11-17**|**High-Dimensional Black-Box Optimization via Guidance Sampling of Diffusion Models**|cs.LG, cs.AI|[2611.22965v1](http://arxiv.org/abs/2611.22965v1)|null|
 |**2026-11-17**|**Cross-cultural Adaptation of Recipes for Low-Resource Languages: A Benchmark and Multilingual Culinary Lexicon for Hausa, Yorùbá, and Igbo**|cs.CL, cs.AI|[2611.22708v1](http://arxiv.org/abs/2611.22708v1)|null|
 |**2026-11-17**|**Towards Data-Efficient, Real-Time World Models**|cs.AI|[2611.22497v1](http://arxiv.org/abs/2611.22497v1)|null|
@@ -77,6 +79,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-04**|**Dialect Matters: A Dialect-Aware Baseline for Igala-English Machine Translation**|cs.CL|[2611.06517v1](http://arxiv.org/abs/2611.06517v1)|null|
 |**2026-11-04**|**AssameseLM-E2B: An Open-Weight Assamese Language Model for Efficient Consumer-Grade Deployment**|cs.CL, cs.AI, cs.LG|[2611.06170v1](http://arxiv.org/abs/2611.06170v1)|null|
 |**2026-11-04**|**CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines**|cs.CL|[2611.05862v1](http://arxiv.org/abs/2611.05862v1)|**[code](https://github.com/Da1yuqin/CARTBench)**|
+
+## Older Than 30 Days
+
+|Date|Title|Categories|PDF|Code|
+|---|---|---|---|---|
+|**2026-11-03**|**AGORA: Sample-Efficient Aggregation of LLM Judges with Heterogeneous Reliability**|cs.AI, cs.CL|[2611.05556v3](http://arxiv.org/abs/2611.05556v3)|null|
 |**2026-11-03**|**Shrinkage prior for implicit generative models**|cs.LG, stat.CO|[2611.05241v1](http://arxiv.org/abs/2611.05241v1)|null|
 |**2026-11-03**|**HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias**|cs.CL|[2611.04949v1](http://arxiv.org/abs/2611.04949v1)|null|
 |**2026-11-03**|**CANDO: Conservative Action-Noise Directional Optimization for Residual Reinforcement Learning**|cs.LG, cs.AI|[2611.04543v1](http://arxiv.org/abs/2611.04543v1)|**[code](https://cando-rl.github.io/)**|
@@ -84,11 +92,6 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-02**|**Decision Transformer with Task-Aware Representations for Offline Meta-Reinforcement Learning**|cs.LG|[2611.04010v1](http://arxiv.org/abs/2611.04010v1)|null|
 |**2026-11-02**|**Variable names provide priors: semantic grounding enables data-efficient numerical prediction by large language models**|cs.AI, cs.CL, cs.LG|[2611.02637v1](http://arxiv.org/abs/2611.02637v1)|null|
 |**2026-11-02**|**SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding**|cs.CV, cs.CL, cs.LG|[2611.02581v1](http://arxiv.org/abs/2611.02581v1)|**[code](https://github.com/CMME-Lab/SMILE)**|
-
-## Older Than 30 Days
-
-|Date|Title|Categories|PDF|Code|
-|---|---|---|---|---|
 |**2026-11-01**|**To Align Long, Plan Short: Simulating Diverse Profile-Aligned Students by Realizing Short-Term Plans in Long-Horizon Learning Environments**|cs.AI, cs.CL, cs.CY|[2611.02002v1](http://arxiv.org/abs/2611.02002v1)|null|
 |**2026-10-31**|**ArSciKids: Arabic Curriculum-Aligned Datasets for Scientific Experiment and Multiple-Choice Question Generation in Primary Education**|cs.CL, cs.AI, cs.LG|[2611.01191v1](http://arxiv.org/abs/2611.01191v1)|null|
 |**2026-10-31**|**Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation**|cs.CL, cs.AI|[2611.01065v1](http://arxiv.org/abs/2611.01065v1)|null|
@@ -224,11 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-09-20**|**BabelArena: A Large-Scale Multilingual Benchmark for LLM Agents**|cs.CL|[2609.23490v1](http://arxiv.org/abs/2609.23490v1)|null|
 |**2026-09-19**|**Beyond Similarity: Coverage-Aware Prompt Selection for Time Series Forecasting with LLMs**|cs.LG, cs.CL|[2609.22977v1](http://arxiv.org/abs/2609.22977v1)|null|
 |**2026-09-18**|**Hybrid Machine Learning-Assisted Raman Spectroscopy with Generative Feature Augmentation for Pharmaceutical Identification**|cs.LG, cond-mat.mtrl-sci|[2610.02224v1](http://arxiv.org/abs/2610.02224v1)|null|
-|**2026-09-18**|**Not All Irregularity Is Equal: Causally Isolating a Rare Failure Mode in Japanese Morphological Inflection**|cs.CL|[2609.21179v1](http://arxiv.org/abs/2609.21179v1)|null|
-|**2026-09-17**|**Generative inversion for early ranking of competing geologic interpretations**|cs.LG|[2609.20978v1](http://arxiv.org/abs/2609.20978v1)|null|
-|**2026-09-17**|**SpaceDiffusion: Over-the-Orbit Diffusion for Space Generate-and-Forward Communications**|cs.IT, cs.AI|[2609.20899v1](http://arxiv.org/abs/2609.20899v1)|null|
 
-README omitted **575** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **578** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors

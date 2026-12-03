@@ -16191,7 +16191,7 @@
     },
     "2611.23158": {
       "id": "2611.23158",
-      "version": "2611.23158v2",
+      "version": "2611.23158v3",
       "title": "MoE--LoRA Methods for Multilingual Adaptation: A Systematic Empirical Study",
       "authors": [
         "Nikit Srivastava",
@@ -16200,14 +16200,14 @@
         "Axel-Cyrille Ngonga Ngomo"
       ],
       "published": "2026-11-17",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "categories": [
         "cs.CL",
         "cs.LG"
       ],
       "abstract": "Routed low-rank adapters offer a parameter-efficient means to improve the performance of large language models (LLMs) across tasks. Hence, it is assumed that they can also be used to improve the support of low-resource languages in LLMs, which currently serve English far better than the thousands of other languages spoken worldwide. However, this assumption has never been verified empirically under a shared multilingual evaluation protocol. We address exactly this gap by comparing eight low-rank adaptation (LoRA) methods on a frozen base model, using 146 training runs across 200 unique languages and more than 10,000 evaluations. Our results suggest that a reduced-scale search can identify viable configurations of LoRA methods but does not reliably predict their relative performance, as the top-ranking configuration is never best at scale. LoRA reliably improves language-model fit on translation data, consistently degrades reading comprehension, and benefits low-resource languages most. These findings suggest that LoRA methods should be regarded as targeted tools rather than general-purpose means for improving the multilingual capabilities of LLMs.",
-      "abs_url": "http://arxiv.org/abs/2611.23158v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.23158v2",
+      "abs_url": "http://arxiv.org/abs/2611.23158v3",
+      "pdf_url": "https://arxiv.org/pdf/2611.23158v3",
       "code_url": null
     },
     "2611.22708": {
@@ -16776,6 +16776,83 @@
       "abstract": "Across benchmarks, large language models have demonstrated impressive summarization capabilities for high-resource languages. In contrast, summarization benchmarks are largely unavailable for low-resource languages. This scarcity poses a challenge for both evaluating LLM summarization capabilities and measuring the effectiveness of LLM-as-a-Judge approaches in these languages. However, previous work in machine translation has contributed parallel datasets that pair sentences in low-resource languages with higher-resource translations. We introduce ParaWeave, a method for automatically transforming these existing sentence-level parallel datasets into coherent document-level benchmarks while preserving their original cross-lingual alignment. We used ParaWeave to construct a summarization benchmark that spans ten language varieties from three families (Afro-Asiatic, Indo-Iranian, and Nilo-Saharan). We use the resulting benchmark to evaluate summarization faithfulness and LLM-as-a-Judge performance for summaries generated from documents in these languages. Pairing low-resource language documents with high-resource translations enables studying the effect of source language on both summarization quality and LLM-as-a-Judge performance. These comparisons reveal gaps in model performance and demonstrate that even current frontier models struggle with faithful low-resource language summarization and evaluation in certain languages. For example, GPT-5.5's summaries of Nilo-Saharan documents are significantly less faithful than their English document counterparts. Native-speaker annotations validate the model judgments in our construction pipeline and judge faithfulness metrics. The proposed pipeline offers a general approach for repurposing existing sentence-level parallel resources for evaluation of document-level tasks.",
       "abs_url": "http://arxiv.org/abs/2611.35264v1",
       "pdf_url": "https://arxiv.org/pdf/2611.35264v1",
+      "code_url": null
+    },
+    "2612.03953": {
+      "id": "2612.03953",
+      "version": "2612.03953v1",
+      "title": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
+      "authors": [
+        "Antigoni Klimi",
+        "Dimitrios Damianos",
+        "Stavros Bompolas",
+        "Vivian Stamou",
+        "Stella Markantonatou",
+        "Vassilis Katsouros",
+        "Georgios Paraskevopoulos"
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "In this work, we investigate training strategies for improved Whisper adaptation for Greek dialects under low-resource constraints. We propose a unified framework that integrates three pillars: data augmentation with an adjacent donor language, multitask learning (joint speech recognition and translation), and a staged curriculum. Our curriculum is implemented as a progressive training pipeline, beginning with cross-lingual translation and donor-language supervision, gradually transitioning to dialect-specific ASR. Empirical results across three distinct low-resource settings (Cypriot, Cretan, and Messenian) demonstrate that our method consistently outperforms conventional fine-tuning across various model scales. Furthermore, detailed ablations validate our design choices, confirming that the synergy between curriculum learning and multitask supervision is essential for effective adaptation.",
+      "abs_url": "http://arxiv.org/abs/2612.03953v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03953v1",
+      "code_url": null
+    },
+    "2612.02229": {
+      "id": "2612.02229",
+      "version": "2612.02229v1",
+      "title": "Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems",
+      "authors": [
+        "Si-Yang Liu",
+        "Hao-Run Cai",
+        "Yi-Chen Zhu",
+        "Wei-Xiang Mao",
+        "Guo Yu",
+        "Zhen Xu",
+        "Heng-Zhuang Li",
+        "Guannan Lai",
+        "Di-Fei Song",
+        "Yu-Sheng Li",
+        "Zi-Rong Li",
+        "Hong-Lin Ren",
+        "Jin-Hao Sheng",
+        "Shao-De Dong",
+        "Zhanli Li",
+        "An-Yang Ji",
+        "De-Chuan Zhan",
+        "Lan-Zhe Guo",
+        "Jun-Peng Jiang",
+        "Han-Jia Ye"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Large-scale pretraining has enabled foundation models to acquire transferable generative capabilities. Complementing content generation, prediction aims to infer unknown outcomes from observed data and constitutes a fundamental capability of intelligent systems. We present Lattice, a family of tabular foundation models designed as the predictive core of general-purpose predictive systems. Through large-scale synthetic pretraining, Lattice acquires transferable predictive capabilities and adapts to new tasks via in-context learning without fine-tuning. We develop classification and regression models with approximately 10M and 38M parameters. Evaluations on TabArena, TALENT, BeyondArena, and TabBench-Bio show that Lattice outperforms strong task-specific tabular methods and is competitive with tabular foundation models of comparable size, with favorable trade-offs between predictive accuracy and inference efficiency. Our native multi-output model, Lattice-MT, shares computation across targets to substantially reduce inference costs while maintaining competitive predictive quality. Pretrained solely on synthetic tabular tasks, Lattice also transfers directly to frozen image and audio embeddings for few-shot classification without modality-specific training. For broader applications, we introduce the Predictive Harness, which maps domain-specific problems to a unified context-query prediction interface and converts predictions into application-specific outputs or decisions. We demonstrate its effectiveness in robotic manipulation, game-based decision making, EEG decoding, SAT solver selection, causal effect estimation, and black-box optimization. These results demonstrate the reusability of pretrained predictive capabilities across target structures, input modalities, and application domains, providing a foundation for general-purpose predictive systems.",
+      "abs_url": "http://arxiv.org/abs/2612.02229v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02229v1",
+      "code_url": null
+    },
+    "2611.05556": {
+      "id": "2611.05556",
+      "version": "2611.05556v3",
+      "title": "AGORA: Sample-Efficient Aggregation of LLM Judges with Heterogeneous Reliability",
+      "authors": [
+        "Junhyung Ahn"
+      ],
+      "published": "2026-11-03",
+      "updated": "2026-12-01",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Large language models (LLMs) are widely used as judges to evaluate generative systems, yet their reliability, defined as the ability to distinguish differences in item quality, varies substantially across judges and evaluation dimensions. Aggregating their ratings is particularly challenging when only a limited number of items are available and human labels are absent. Existing methods either ignore differences in judge reliability, as in mean aggregation, or require estimating many parameters from limited data, as in Dawid-Skene. We propose AGORA (Aggregation of Reliability-weighted Assessments), an unsupervised method that jointly estimates latent item qualities and dimension-specific judge reliabilities from observed ratings alone. Grounded in item response theory, AGORA exploits the ordinal structure of rating scales to reduce the number of parameters per judge from quadratic to linear in the number of rating categories, while leveraging correlations across evaluation dimensions. Theoretically, we show that AGORA achieves greater accuracy gains over mean aggregation with fewer items as judges vary more widely in reliability, and is more sample-efficient than Dawid-Skene even when both models are correctly specified. Across three benchmarks, AGORA achieves the highest correlation with human ratings among the evaluated score aggregators at both small and full sample sizes, while its pairwise extension matches or outperforms existing baselines.",
+      "abs_url": "http://arxiv.org/abs/2611.05556v3",
+      "pdf_url": "https://arxiv.org/pdf/2611.05556v3",
       "code_url": null
     }
   }
