@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **778**
-- Recent 30 days: **57**
-- Older than 30 days: **721**
+- Recent 30 days: **54**
+- Older than 30 days: **724**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -76,14 +76,14 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-05**|**How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?**|cs.NI, cs.CL|[2611.07982v1](http://arxiv.org/abs/2611.07982v1)|**[code](https://github.com/ggck43/intent2slo)**|
 |**2026-11-05**|**ACSeL: Adaptive Configuration Search for Hardware-Constrained LLM Inference**|cs.LG|[2611.07570v1](http://arxiv.org/abs/2611.07570v1)|null|
 |**2026-11-05**|**Scenario Augmentation for Rare Financial Events via Multimodal Latent Diffusion**|cs.LG|[2611.07282v1](http://arxiv.org/abs/2611.07282v1)|null|
-|**2026-11-04**|**Dialect Matters: A Dialect-Aware Baseline for Igala-English Machine Translation**|cs.CL|[2611.06517v1](http://arxiv.org/abs/2611.06517v1)|null|
-|**2026-11-04**|**AssameseLM-E2B: An Open-Weight Assamese Language Model for Efficient Consumer-Grade Deployment**|cs.CL, cs.AI, cs.LG|[2611.06170v1](http://arxiv.org/abs/2611.06170v1)|null|
-|**2026-11-04**|**CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines**|cs.CL|[2611.05862v1](http://arxiv.org/abs/2611.05862v1)|**[code](https://github.com/Da1yuqin/CARTBench)**|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-04**|**Dialect Matters: A Dialect-Aware Baseline for Igala-English Machine Translation**|cs.CL|[2611.06517v1](http://arxiv.org/abs/2611.06517v1)|null|
+|**2026-11-04**|**AssameseLM-E2B: An Open-Weight Assamese Language Model for Efficient Consumer-Grade Deployment**|cs.CL, cs.AI, cs.LG|[2611.06170v1](http://arxiv.org/abs/2611.06170v1)|null|
+|**2026-11-04**|**CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines**|cs.CL|[2611.05862v1](http://arxiv.org/abs/2611.05862v1)|**[code](https://github.com/Da1yuqin/CARTBench)**|
 |**2026-11-03**|**AGORA: Sample-Efficient Aggregation of LLM Judges with Heterogeneous Reliability**|cs.AI, cs.CL|[2611.05556v3](http://arxiv.org/abs/2611.05556v3)|null|
 |**2026-11-03**|**Shrinkage prior for implicit generative models**|cs.LG, stat.CO|[2611.05241v1](http://arxiv.org/abs/2611.05241v1)|null|
 |**2026-11-03**|**HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias**|cs.CL|[2611.04949v1](http://arxiv.org/abs/2611.04949v1)|null|
