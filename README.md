@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.05
+## Updated on 2026.12.06
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **778**
-- Recent 30 days: **54**
-- Older than 30 days: **724**
+- Recent 30 days: **50**
+- Older than 30 days: **728**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -72,15 +72,15 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-06**|**Are These Programmers Ripe Enough to Eat? Evaluating How LLMs Handle Lexical Knowledge Conflicts in Translation**|cs.CL, cs.LG|[2611.09785v1](http://arxiv.org/abs/2611.09785v1)|null|
 |**2026-11-06**|**Khmer PFGen-Bench: Building a Judge-Free Benchmark for Open-Ended Generation in a Low-Resource Language**|cs.CL|[2611.09222v1](http://arxiv.org/abs/2611.09222v1)|null|
 |**2026-11-06**|**Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness**|cs.AI|[2611.08908v1](http://arxiv.org/abs/2611.08908v1)|null|
-|**2026-11-05**|**Automatic keyphrase extraction and annotation: modern theoretical approaches and practical solutions for text and speech**|cs.CL, cs.HC|[2611.08006v1](http://arxiv.org/abs/2611.08006v1)|null|
-|**2026-11-05**|**How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?**|cs.NI, cs.CL|[2611.07982v1](http://arxiv.org/abs/2611.07982v1)|**[code](https://github.com/ggck43/intent2slo)**|
-|**2026-11-05**|**ACSeL: Adaptive Configuration Search for Hardware-Constrained LLM Inference**|cs.LG|[2611.07570v1](http://arxiv.org/abs/2611.07570v1)|null|
-|**2026-11-05**|**Scenario Augmentation for Rare Financial Events via Multimodal Latent Diffusion**|cs.LG|[2611.07282v1](http://arxiv.org/abs/2611.07282v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-05**|**Automatic keyphrase extraction and annotation: modern theoretical approaches and practical solutions for text and speech**|cs.CL, cs.HC|[2611.08006v1](http://arxiv.org/abs/2611.08006v1)|null|
+|**2026-11-05**|**How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?**|cs.NI, cs.CL|[2611.07982v1](http://arxiv.org/abs/2611.07982v1)|**[code](https://github.com/ggck43/intent2slo)**|
+|**2026-11-05**|**ACSeL: Adaptive Configuration Search for Hardware-Constrained LLM Inference**|cs.LG|[2611.07570v1](http://arxiv.org/abs/2611.07570v1)|null|
+|**2026-11-05**|**Scenario Augmentation for Rare Financial Events via Multimodal Latent Diffusion**|cs.LG|[2611.07282v1](http://arxiv.org/abs/2611.07282v1)|null|
 |**2026-11-04**|**Dialect Matters: A Dialect-Aware Baseline for Igala-English Machine Translation**|cs.CL|[2611.06517v1](http://arxiv.org/abs/2611.06517v1)|null|
 |**2026-11-04**|**AssameseLM-E2B: An Open-Weight Assamese Language Model for Efficient Consumer-Grade Deployment**|cs.CL, cs.AI, cs.LG|[2611.06170v1](http://arxiv.org/abs/2611.06170v1)|null|
 |**2026-11-04**|**CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines**|cs.CL|[2611.05862v1](http://arxiv.org/abs/2611.05862v1)|**[code](https://github.com/Da1yuqin/CARTBench)**|
