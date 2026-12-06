@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **778**
-- Recent 30 days: **50**
-- Older than 30 days: **728**
+- Recent 30 days: **46**
+- Older than 30 days: **732**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -68,15 +68,15 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-10**|**ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows**|cs.AI, cs.LG, cs.MA|[2611.14492v1](http://arxiv.org/abs/2611.14492v1)|null|
 |**2026-11-09**|**A Large-Scale Dataset for Cross-Lingual Multi-Jurisdiction Patent Drafting from Patent Cooperation Treaty Applications**|cs.CL, cs.AI|[2611.11891v1](http://arxiv.org/abs/2611.11891v1)|null|
 |**2026-11-08**|**Out of Parameters, Saved by Syntax: UD-PrMPT for Parser Augmented Low Resource Machine Translation**|cs.CL|[2611.11597v1](http://arxiv.org/abs/2611.11597v1)|null|
-|**2026-11-06**|**Generative Active Learning for Label-Efficient Pan-Organ Ultrasound Diagnosis**|cs.AI, cs.HC|[2611.10180v1](http://arxiv.org/abs/2611.10180v1)|null|
-|**2026-11-06**|**Are These Programmers Ripe Enough to Eat? Evaluating How LLMs Handle Lexical Knowledge Conflicts in Translation**|cs.CL, cs.LG|[2611.09785v1](http://arxiv.org/abs/2611.09785v1)|null|
-|**2026-11-06**|**Khmer PFGen-Bench: Building a Judge-Free Benchmark for Open-Ended Generation in a Low-Resource Language**|cs.CL|[2611.09222v1](http://arxiv.org/abs/2611.09222v1)|null|
-|**2026-11-06**|**Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness**|cs.AI|[2611.08908v1](http://arxiv.org/abs/2611.08908v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-06**|**Generative Active Learning for Label-Efficient Pan-Organ Ultrasound Diagnosis**|cs.AI, cs.HC|[2611.10180v1](http://arxiv.org/abs/2611.10180v1)|null|
+|**2026-11-06**|**Are These Programmers Ripe Enough to Eat? Evaluating How LLMs Handle Lexical Knowledge Conflicts in Translation**|cs.CL, cs.LG|[2611.09785v1](http://arxiv.org/abs/2611.09785v1)|null|
+|**2026-11-06**|**Khmer PFGen-Bench: Building a Judge-Free Benchmark for Open-Ended Generation in a Low-Resource Language**|cs.CL|[2611.09222v1](http://arxiv.org/abs/2611.09222v1)|null|
+|**2026-11-06**|**Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness**|cs.AI|[2611.08908v1](http://arxiv.org/abs/2611.08908v1)|null|
 |**2026-11-05**|**Automatic keyphrase extraction and annotation: modern theoretical approaches and practical solutions for text and speech**|cs.CL, cs.HC|[2611.08006v1](http://arxiv.org/abs/2611.08006v1)|null|
 |**2026-11-05**|**How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?**|cs.NI, cs.CL|[2611.07982v1](http://arxiv.org/abs/2611.07982v1)|**[code](https://github.com/ggck43/intent2slo)**|
 |**2026-11-05**|**ACSeL: Adaptive Configuration Search for Hardware-Constrained LLM Inference**|cs.LG|[2611.07570v1](http://arxiv.org/abs/2611.07570v1)|null|
