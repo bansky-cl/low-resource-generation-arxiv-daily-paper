@@ -16854,6 +16854,30 @@
       "abs_url": "http://arxiv.org/abs/2611.05556v3",
       "pdf_url": "https://arxiv.org/pdf/2611.05556v3",
       "code_url": null
+    },
+    "2612.06575": {
+      "id": "2612.06575",
+      "version": "2612.06575v1",
+      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+      "authors": [
+        "Yining Wu",
+        "Reyhaneh Hosseinpour",
+        "Max Bareither",
+        "Tianshu Du",
+        "Caitlyn Pratt",
+        "Richard M. Golden",
+        "Ying Ding"
+      ],
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "cs.CL",
+        "cs.HC"
+      ],
+      "abstract": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimensions: target-emotion alignment and intensity control. We compare three prompt-based strategies (zero-shot, descriptive, and few-shot prompting) with activation-based vector injection for fear, sadness, and anger at mild and strong intensities in respiratory history-taking dialogues. The comparison is conducted on Qwen2.5-7B-Instruct (Qwen), with prompting additionally evaluated on two other models. Across 927 held-out clinician turns, GPT-5 evaluation shows higher overall target-emotion alignment for vector injection than the best prompt-based strategy on Qwen (51.4% versus 34.8%). However, few-shot prompting achieves higher intensity distinguishability for fear (83.0% versus 43.8%) and anger (78.9% versus 64.3%), whereas vector injection performs better for sadness. Steering efficacy also varies with dialogue position and emotion compatibility. Supplementary evaluation reveals lower clinical faithfulness under vector injection than the uninstructed baseline. These findings show that emotion-steering efficacy varies across methods, emotions, and dialogue contexts, and that stronger emotion alignment does not necessarily translate into better intensity control or clinical faithfulness.",
+      "abs_url": "http://arxiv.org/abs/2612.06575v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06575v1",
+      "code_url": null
     }
   }
 }

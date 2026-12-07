@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **778**
-- Recent 30 days: **46**
+- Total papers in JSON: **779**
+- Recent 30 days: **47**
 - Older than 30 days: **732**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,6 +22,7 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients**|cs.CL, cs.HC|[2612.06575v1](http://arxiv.org/abs/2612.06575v1)|null|
 |**2026-12-02**|**Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning**|cs.CL|[2612.03953v1](http://arxiv.org/abs/2612.03953v1)|null|
 |**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|cs.LG|[2612.02229v1](http://arxiv.org/abs/2612.02229v1)|null|
 |**2026-11-29**|**Mitigating Data Scarcity for Low-Resource Discourse Classification via Large Language Model-Driven Cross-Lingual Synthetic Generation**|cs.AI|[2611.39731v1](http://arxiv.org/abs/2611.39731v1)|null|
@@ -226,9 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-09-20**|**Error-Supervised Synthetic Learner Writing for Automated Essay Scoring**|cs.CL|[2609.23573v1](http://arxiv.org/abs/2609.23573v1)|null|
 |**2026-09-20**|**BabelArena: A Large-Scale Multilingual Benchmark for LLM Agents**|cs.CL|[2609.23490v1](http://arxiv.org/abs/2609.23490v1)|null|
 |**2026-09-19**|**Beyond Similarity: Coverage-Aware Prompt Selection for Time Series Forecasting with LLMs**|cs.LG, cs.CL|[2609.22977v1](http://arxiv.org/abs/2609.22977v1)|null|
-|**2026-09-18**|**Hybrid Machine Learning-Assisted Raman Spectroscopy with Generative Feature Augmentation for Pharmaceutical Identification**|cs.LG, cond-mat.mtrl-sci|[2610.02224v1](http://arxiv.org/abs/2610.02224v1)|null|
 
-README omitted **578** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **579** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
