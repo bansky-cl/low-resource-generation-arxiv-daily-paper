@@ -7,27 +7,34 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **786**
-- Recent 30 days: **53**
-- Older than 30 days: **733**
+- Total papers in JSON: **793**
+- Recent 30 days: **59**
+- Older than 30 days: **734**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|cs.CL|[2612.15402v1](http://arxiv.org/abs/2612.15402v1)|null|
+|**2026-12-09**|**QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States**|quant-ph, cs.AI|[2612.14451v1](http://arxiv.org/abs/2612.14451v1)|null|
+|**2026-12-09**|**Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects**|cs.CL, cs.AI, cs.LG|[2612.14333v1](http://arxiv.org/abs/2612.14333v1)|null|
+|**2026-12-08**|**Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies**|cs.RO, cs.AI, cs.LG|[2612.13884v1](http://arxiv.org/abs/2612.13884v1)|null|
+|**2026-12-08**|**WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**|cs.CL|[2612.13565v1](http://arxiv.org/abs/2612.13565v1)|**[code](https://github.com/formallinguist/Icon_2026)**|
+|**2026-12-08**|**Advancing broad learning through structured feature generation**|cs.LG, cs.AI|[2612.12941v1](http://arxiv.org/abs/2612.12941v1)|null|
 |**2026-12-07**|**SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance**|cs.CL|[2612.11378v1](http://arxiv.org/abs/2612.11378v1)|null|
 |**2026-12-07**|**VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems**|eess.SY, cs.LG|[2612.10678v1](http://arxiv.org/abs/2612.10678v1)|null|
 |**2026-12-07**|**Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR**|cs.SD, cs.CL|[2612.10578v1](http://arxiv.org/abs/2612.10578v1)|null|
-|**2026-12-06**|**Do Instruct and CoT Always Help? Task-Dependent Model Selection and Adaptation of Open-Source LLMs for Biomedical Tasks**|cs.CL|[2612.09950v1](http://arxiv.org/abs/2612.09950v1)|null|
+|**2026-12-06**|**Do Instruct and CoT Always Help? Task-Dependent Model Selection and Adaptation of Open-Source LLMs for Biomedical Tasks**|cs.CL|[2612.09950v2](http://arxiv.org/abs/2612.09950v2)|null|
 |**2026-12-06**|**HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark**|cs.CL|[2612.09668v1](http://arxiv.org/abs/2612.09668v1)|null|
 |**2026-12-06**|**Trace Triage: Learning to Route Recovery for Failed Agent Executions**|cs.LG, cs.AI|[2612.09291v1](http://arxiv.org/abs/2612.09291v1)|null|
+|**2026-12-05**|**Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design**|cs.NE, cs.AI, math.OC|[2612.11831v1](http://arxiv.org/abs/2612.11831v1)|null|
 |**2026-12-04**|**Speech-to-Text Translation for Swahili**|cs.AI, cs.CL|[2612.08323v1](http://arxiv.org/abs/2612.08323v1)|null|
 |**2026-12-03**|**Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients**|cs.CL, cs.HC|[2612.06575v1](http://arxiv.org/abs/2612.06575v1)|null|
 |**2026-12-02**|**Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning**|cs.CL|[2612.03953v1](http://arxiv.org/abs/2612.03953v1)|null|
@@ -74,12 +81,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-11**|**Is Jev a Good Multilingual Judge?**|cs.CL|[2611.14861v1](http://arxiv.org/abs/2611.14861v1)|null|
 |**2026-11-10**|**An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue**|cs.CL, cs.SD, eess.AS|[2611.14774v1](http://arxiv.org/abs/2611.14774v1)|null|
 |**2026-11-10**|**ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows**|cs.AI, cs.LG, cs.MA|[2611.14492v1](http://arxiv.org/abs/2611.14492v1)|null|
-|**2026-11-09**|**A Large-Scale Dataset for Cross-Lingual Multi-Jurisdiction Patent Drafting from Patent Cooperation Treaty Applications**|cs.CL, cs.AI|[2611.11891v1](http://arxiv.org/abs/2611.11891v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-09**|**A Large-Scale Dataset for Cross-Lingual Multi-Jurisdiction Patent Drafting from Patent Cooperation Treaty Applications**|cs.CL, cs.AI|[2611.11891v1](http://arxiv.org/abs/2611.11891v1)|null|
 |**2026-11-08**|**Out of Parameters, Saved by Syntax: UD-PrMPT for Parser Augmented Low Resource Machine Translation**|cs.CL|[2611.11597v1](http://arxiv.org/abs/2611.11597v1)|null|
 |**2026-11-06**|**Generative Active Learning for Label-Efficient Pan-Organ Ultrasound Diagnosis**|cs.AI, cs.HC|[2611.10180v1](http://arxiv.org/abs/2611.10180v1)|null|
 |**2026-11-06**|**Are These Programmers Ripe Enough to Eat? Evaluating How LLMs Handle Lexical Knowledge Conflicts in Translation**|cs.CL, cs.LG|[2611.09785v1](http://arxiv.org/abs/2611.09785v1)|null|
@@ -220,15 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-09-29**|**MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows**|cs.AI|[2609.37053v1](http://arxiv.org/abs/2609.37053v1)|null|
 |**2026-09-29**|**Dating the Model: Hidden Dates in System Prompts Affect LLM Evaluation**|cs.CL|[2609.36931v1](http://arxiv.org/abs/2609.36931v1)|null|
 |**2026-09-28**|**The Uneven Decline of Collective Knowledge Production: Evidence from Stack Overflow After Generative AI**|cs.SE, cs.AI, cs.DL|[2609.36069v1](http://arxiv.org/abs/2609.36069v1)|null|
-|**2026-09-27**|**QuPID: Quantum Parameter-Efficient Input-Dependent Retrieval Adaptation for Medical RAG**|cs.AI, cs.LG|[2609.33351v1](http://arxiv.org/abs/2609.33351v1)|null|
-|**2026-09-27**|**BaatCheet: A Multilingual Corpus for Dialogue Translation in Indian Languages**|cs.CL|[2609.33296v1](http://arxiv.org/abs/2609.33296v1)|null|
-|**2026-09-27**|**Save Your Saturated Data: Learning Beyond Reward Saturation in Group-Based RL**|cs.LG, cs.CL|[2609.33126v1](http://arxiv.org/abs/2609.33126v1)|null|
-|**2026-09-25**|**Evaluating Cultural Awareness of LLMs for Haitian Creole**|cs.CL, cs.AI|[2609.31506v1](http://arxiv.org/abs/2609.31506v1)|null|
-|**2026-09-25**|**LUMO (Lightweight Unified Multilingual Orchestrator): A Privacy Preserving Offline Voice Assistant**|cs.LG|[2609.30692v1](http://arxiv.org/abs/2609.30692v1)|null|
-|**2026-09-24**|**All In Good Time: Causality-Aware Framework for LLM-Based Simultaneous Speech-to-Speech Translation**|cs.CL|[2609.30416v1](http://arxiv.org/abs/2609.30416v1)|null|
-|**2026-09-23**|**Beyond Poetry: Can Large Language Models Generate Classical Arabic Maqamat?**|cs.CL, cs.AI|[2609.28245v1](http://arxiv.org/abs/2609.28245v1)|null|
 
-README omitted **586** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **593** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
