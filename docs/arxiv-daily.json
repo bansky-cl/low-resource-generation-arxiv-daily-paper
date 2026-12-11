@@ -17187,6 +17187,67 @@
       "abs_url": "http://arxiv.org/abs/2612.12941v1",
       "pdf_url": "https://arxiv.org/pdf/2612.12941v1",
       "code_url": null
+    },
+    "2612.17109": {
+      "id": "2612.17109",
+      "version": "2612.17109v1",
+      "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
+      "authors": [
+        "Georg Hofmann",
+        "Annemarie Friedrich"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects relevant training examples as demonstrations using dense encoders, enables the model to predict labeled spans effectively. Among all configurations, the XML-style prompt with the Qwen model achieved the best performance. Our system ranked third in the official evaluation, highlighting the potential of few-shot prompting of large language models for fine-grained span classification tasks, especially in low-resource scenarios.",
+      "abs_url": "http://arxiv.org/abs/2612.17109v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17109v1",
+      "code_url": null
+    },
+    "2612.16746": {
+      "id": "2612.16746",
+      "version": "2612.16746v1",
+      "title": "From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models",
+      "authors": [
+        "Anagha S Nair",
+        "Vignesh Kumar Kembu",
+        "K V Riya",
+        "Antony Samuel",
+        "Antonino Nocera",
+        "Vinod P"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "abstract": "Static malware analysis demands substantial reverse engineering expertise to manually inspect decompiled code and infer adversarial intent. While Large Language Models (LLMs) show promise in automated code comprehension, their capacity to map low-level binary logic to standardized threat frameworks remains largely unquantified. In this work, we evaluate the efficacy of LLM in inferring MITRE ATT&CK tactics directly from decompiled routines of Windows Portable Executable (PE) binaries. Specifically, we statically extract individual functions via Ghidra and assess model performance under zero-shot and few-shot prompting regimes. To evaluate attribution reliability, we quantify inter-model agreement via Jaccard similarity and benchmark predicted tactic sets against ground-truth threat intelligence reports. Our findings characterize the accuracy, consistency, and operational boundaries of LLMs in automated behavioral attribution, offering actionable insights for integrating generative models into static reverse engineering workflows.",
+      "abs_url": "http://arxiv.org/abs/2612.16746v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16746v1",
+      "code_url": null
+    },
+    "2612.16310": {
+      "id": "2612.16310",
+      "version": "2612.16310v1",
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "authors": [
+        "Xinyang Zhou",
+        "Zigeng Chen",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic continuous states, and commits confident predictions to discrete tokens. This semi-continuous process lets unresolved positions retain and revise partial denoising states while completed tokens provide context for further generation. The 7B conversion uses approximately 1.1B additional training tokens, about $1/41$ of ELF's OpenWebText training budget. Across seven benchmarks spanning code generation, mathematics, instruction following, and knowledge-intensive QA, our 1.5B and 7B models achieve overall scores of 46.8 and 63.89, outperforming their AR initializers, AR fine-tuning controls, Fast-dLLM v2, and Fast-dLLM v2-FT. On HumanEval Plus and MBPP Plus, the 7B model outperforms Fast-dLLM v2 by 1.83 and 8.47 points while achieving 1.27$\\times$ and 1.14$\\times$ throughput, respectively. Code: https://github.com/xyangzhou/SC-dLLM & Model: https://huggingface.co/xyangzhou/SC-dLLM",
+      "abs_url": "http://arxiv.org/abs/2612.16310v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16310v1",
+      "code_url": "https://huggingface.co/xyangzhou/SC-dLLM"
     }
   }
 }

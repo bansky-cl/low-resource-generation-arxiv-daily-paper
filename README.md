@@ -7,21 +7,24 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **793**
-- Recent 30 days: **59**
-- Older than 30 days: **734**
+- Total papers in JSON: **796**
+- Recent 30 days: **60**
+- Older than 30 days: **736**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments**|cs.CL|[2612.17109v1](http://arxiv.org/abs/2612.17109v1)|null|
+|**2026-12-10**|**From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models**|cs.CR, cs.AI|[2612.16746v1](http://arxiv.org/abs/2612.16746v1)|null|
+|**2026-12-10**|**Into the Continuum: Efficient Semi-Continuous Diffusion LLMs**|cs.CL|[2612.16310v1](http://arxiv.org/abs/2612.16310v1)|**[code](https://huggingface.co/xyangzhou/SC-dLLM)**|
 |**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|cs.CL|[2612.15402v1](http://arxiv.org/abs/2612.15402v1)|null|
 |**2026-12-09**|**QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States**|quant-ph, cs.AI|[2612.14451v1](http://arxiv.org/abs/2612.14451v1)|null|
 |**2026-12-09**|**Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects**|cs.CL, cs.AI, cs.LG|[2612.14333v1](http://arxiv.org/abs/2612.14333v1)|null|
@@ -79,13 +82,13 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-11**|**Observations Drift, Structures Remain: Structural Pretraining with Time Alignment for Electromagnetic Signals**|cs.LG|[2611.15566v1](http://arxiv.org/abs/2611.15566v1)|null|
 |**2026-11-11**|**Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs**|cs.AI|[2611.14924v1](http://arxiv.org/abs/2611.14924v1)|null|
 |**2026-11-11**|**Is Jev a Good Multilingual Judge?**|cs.CL|[2611.14861v1](http://arxiv.org/abs/2611.14861v1)|null|
-|**2026-11-10**|**An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue**|cs.CL, cs.SD, eess.AS|[2611.14774v1](http://arxiv.org/abs/2611.14774v1)|null|
-|**2026-11-10**|**ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows**|cs.AI, cs.LG, cs.MA|[2611.14492v1](http://arxiv.org/abs/2611.14492v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-10**|**An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue**|cs.CL, cs.SD, eess.AS|[2611.14774v1](http://arxiv.org/abs/2611.14774v1)|null|
+|**2026-11-10**|**ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows**|cs.AI, cs.LG, cs.MA|[2611.14492v1](http://arxiv.org/abs/2611.14492v1)|null|
 |**2026-11-09**|**A Large-Scale Dataset for Cross-Lingual Multi-Jurisdiction Patent Drafting from Patent Cooperation Treaty Applications**|cs.CL, cs.AI|[2611.11891v1](http://arxiv.org/abs/2611.11891v1)|null|
 |**2026-11-08**|**Out of Parameters, Saved by Syntax: UD-PrMPT for Parser Augmented Low Resource Machine Translation**|cs.CL|[2611.11597v1](http://arxiv.org/abs/2611.11597v1)|null|
 |**2026-11-06**|**Generative Active Learning for Label-Efficient Pan-Organ Ultrasound Diagnosis**|cs.AI, cs.HC|[2611.10180v1](http://arxiv.org/abs/2611.10180v1)|null|
@@ -224,11 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-09-30**|**Beyond Text: LLM-Based Dimensional Emotion Evaluation in Multimodal Dialogue**|cs.CL, cs.AI, cs.LG, cs.MM|[2609.39072v1](http://arxiv.org/abs/2609.39072v1)|null|
 |**2026-09-30**|**StateTree: Enhancing Long-Term Dialogue Reasoning via Reinforcement Learning**|cs.CL, cs.AI|[2609.38809v1](http://arxiv.org/abs/2609.38809v1)|null|
 |**2026-09-29**|**Towards Model as a Library: Offline, Community-Sourced AI for Low-Resource African Languages**|cs.AI, cs.CL, cs.HC|[2609.38574v1](http://arxiv.org/abs/2609.38574v1)|null|
-|**2026-09-29**|**MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows**|cs.AI|[2609.37053v1](http://arxiv.org/abs/2609.37053v1)|null|
-|**2026-09-29**|**Dating the Model: Hidden Dates in System Prompts Affect LLM Evaluation**|cs.CL|[2609.36931v1](http://arxiv.org/abs/2609.36931v1)|null|
-|**2026-09-28**|**The Uneven Decline of Collective Knowledge Production: Evidence from Stack Overflow After Generative AI**|cs.SE, cs.AI, cs.DL|[2609.36069v1](http://arxiv.org/abs/2609.36069v1)|null|
 
-README omitted **593** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **596** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
