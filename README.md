@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **796**
-- Recent 30 days: **60**
-- Older than 30 days: **736**
+- Recent 30 days: **57**
+- Older than 30 days: **739**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -79,14 +79,14 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-12**|**Fine-Tuned Small Language Model for Synthetic Clinical Data Generation and Predictive Healthcare Analytics**|cs.AI|[2611.16460v1](http://arxiv.org/abs/2611.16460v1)|null|
 |**2026-11-12**|**IsharaBART: An efficient BART-Based Framework for Low-Resource Bangla Sign Language Translation**|cs.CL|[2611.16359v1](http://arxiv.org/abs/2611.16359v1)|null|
 |**2026-11-12**|**Few-Shot Cross-Subject Neural--Image Retrieval via Stimulus-Anchored Latent Bias Calibration**|cs.LG|[2611.16257v1](http://arxiv.org/abs/2611.16257v1)|**[code](https://github.com/Xizhang-Yao/SA-LBC)**|
-|**2026-11-11**|**Observations Drift, Structures Remain: Structural Pretraining with Time Alignment for Electromagnetic Signals**|cs.LG|[2611.15566v1](http://arxiv.org/abs/2611.15566v1)|null|
-|**2026-11-11**|**Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs**|cs.AI|[2611.14924v1](http://arxiv.org/abs/2611.14924v1)|null|
-|**2026-11-11**|**Is Jev a Good Multilingual Judge?**|cs.CL|[2611.14861v1](http://arxiv.org/abs/2611.14861v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-11**|**Observations Drift, Structures Remain: Structural Pretraining with Time Alignment for Electromagnetic Signals**|cs.LG|[2611.15566v1](http://arxiv.org/abs/2611.15566v1)|null|
+|**2026-11-11**|**Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs**|cs.AI|[2611.14924v1](http://arxiv.org/abs/2611.14924v1)|null|
+|**2026-11-11**|**Is Jev a Good Multilingual Judge?**|cs.CL|[2611.14861v1](http://arxiv.org/abs/2611.14861v1)|null|
 |**2026-11-10**|**An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue**|cs.CL, cs.SD, eess.AS|[2611.14774v1](http://arxiv.org/abs/2611.14774v1)|null|
 |**2026-11-10**|**ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows**|cs.AI, cs.LG, cs.MA|[2611.14492v1](http://arxiv.org/abs/2611.14492v1)|null|
 |**2026-11-09**|**A Large-Scale Dataset for Cross-Lingual Multi-Jurisdiction Patent Drafting from Patent Cooperation Treaty Applications**|cs.CL, cs.AI|[2611.11891v1](http://arxiv.org/abs/2611.11891v1)|null|
