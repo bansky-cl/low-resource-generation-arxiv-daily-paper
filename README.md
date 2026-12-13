@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.12
+## Updated on 2026.12.13
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **796**
-- Recent 30 days: **57**
-- Older than 30 days: **739**
+- Recent 30 days: **52**
+- Older than 30 days: **744**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -74,16 +74,16 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-14**|**A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech**|cs.CL|[2611.19145v1](http://arxiv.org/abs/2611.19145v1)|null|
 |**2026-11-13**|**A Multi-Layered AI Pipeline for BPMN Generation from Natural Language**|cs.CL|[2611.18157v1](http://arxiv.org/abs/2611.18157v1)|null|
 |**2026-11-13**|**VEPO: Mitigating Multilingual Hallucinations in LVLMs via Visual Evidence-guided Preference Optimization**|cs.CL|[2611.18096v1](http://arxiv.org/abs/2611.18096v1)|null|
-|**2026-11-12**|**An Integrated Architecture for Data-Efficient Real-Time Neural Imitation of Nonlinear Time-Optimal Model Predictive Control**|eess.SY, cs.LG, cs.RO|[2611.17005v1](http://arxiv.org/abs/2611.17005v1)|null|
-|**2026-11-12**|**EvenVLM: A Text and Multimodal Dataset for the Even Language with Vision-Language Fine-Tuning**|cs.CL|[2611.16500v1](http://arxiv.org/abs/2611.16500v1)|null|
-|**2026-11-12**|**Fine-Tuned Small Language Model for Synthetic Clinical Data Generation and Predictive Healthcare Analytics**|cs.AI|[2611.16460v1](http://arxiv.org/abs/2611.16460v1)|null|
-|**2026-11-12**|**IsharaBART: An efficient BART-Based Framework for Low-Resource Bangla Sign Language Translation**|cs.CL|[2611.16359v1](http://arxiv.org/abs/2611.16359v1)|null|
-|**2026-11-12**|**Few-Shot Cross-Subject Neural--Image Retrieval via Stimulus-Anchored Latent Bias Calibration**|cs.LG|[2611.16257v1](http://arxiv.org/abs/2611.16257v1)|**[code](https://github.com/Xizhang-Yao/SA-LBC)**|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-12**|**An Integrated Architecture for Data-Efficient Real-Time Neural Imitation of Nonlinear Time-Optimal Model Predictive Control**|eess.SY, cs.LG, cs.RO|[2611.17005v1](http://arxiv.org/abs/2611.17005v1)|null|
+|**2026-11-12**|**EvenVLM: A Text and Multimodal Dataset for the Even Language with Vision-Language Fine-Tuning**|cs.CL|[2611.16500v1](http://arxiv.org/abs/2611.16500v1)|null|
+|**2026-11-12**|**Fine-Tuned Small Language Model for Synthetic Clinical Data Generation and Predictive Healthcare Analytics**|cs.AI|[2611.16460v1](http://arxiv.org/abs/2611.16460v1)|null|
+|**2026-11-12**|**IsharaBART: An efficient BART-Based Framework for Low-Resource Bangla Sign Language Translation**|cs.CL|[2611.16359v1](http://arxiv.org/abs/2611.16359v1)|null|
+|**2026-11-12**|**Few-Shot Cross-Subject Neural--Image Retrieval via Stimulus-Anchored Latent Bias Calibration**|cs.LG|[2611.16257v1](http://arxiv.org/abs/2611.16257v1)|**[code](https://github.com/Xizhang-Yao/SA-LBC)**|
 |**2026-11-11**|**Observations Drift, Structures Remain: Structural Pretraining with Time Alignment for Electromagnetic Signals**|cs.LG|[2611.15566v1](http://arxiv.org/abs/2611.15566v1)|null|
 |**2026-11-11**|**Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs**|cs.AI|[2611.14924v1](http://arxiv.org/abs/2611.14924v1)|null|
 |**2026-11-11**|**Is Jev a Good Multilingual Judge?**|cs.CL|[2611.14861v1](http://arxiv.org/abs/2611.14861v1)|null|
