@@ -7,21 +7,24 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **796**
-- Recent 30 days: **52**
-- Older than 30 days: **744**
+- Total papers in JSON: **799**
+- Recent 30 days: **53**
+- Older than 30 days: **746**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**A diffusion model based on quantum-channel corruption: Application to oral cancer images**|quant-ph, cs.AI, cs.LG|[2612.18757v1](http://arxiv.org/abs/2612.18757v1)|null|
+|**2026-12-11**|**Kernel Dispersing Diffusion Sampling**|stat.ML, cs.LG|[2612.18414v1](http://arxiv.org/abs/2612.18414v1)|null|
+|**2026-12-11**|**A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis**|cs.LG|[2612.18241v1](http://arxiv.org/abs/2612.18241v1)|null|
 |**2026-12-10**|**Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments**|cs.CL|[2612.17109v1](http://arxiv.org/abs/2612.17109v1)|null|
 |**2026-12-10**|**From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models**|cs.CR, cs.AI|[2612.16746v1](http://arxiv.org/abs/2612.16746v1)|null|
 |**2026-12-10**|**Into the Continuum: Efficient Semi-Continuous Diffusion LLMs**|cs.CL|[2612.16310v1](http://arxiv.org/abs/2612.16310v1)|**[code](https://huggingface.co/xyangzhou/SC-dLLM)**|
@@ -72,13 +75,13 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-15**|**Attribute or Abstain: Evaluating Evidence-Grounded Retrieval on the Low-Resource African Business Web**|cs.CL, cs.IR|[2611.19900v1](http://arxiv.org/abs/2611.19900v1)|null|
 |**2026-11-14**|**STaSBO: LLM-Guided Strategy Planning and Configuration Selection for Bayesian Optimization**|cs.AI|[2611.19214v1](http://arxiv.org/abs/2611.19214v1)|null|
 |**2026-11-14**|**A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech**|cs.CL|[2611.19145v1](http://arxiv.org/abs/2611.19145v1)|null|
-|**2026-11-13**|**A Multi-Layered AI Pipeline for BPMN Generation from Natural Language**|cs.CL|[2611.18157v1](http://arxiv.org/abs/2611.18157v1)|null|
-|**2026-11-13**|**VEPO: Mitigating Multilingual Hallucinations in LVLMs via Visual Evidence-guided Preference Optimization**|cs.CL|[2611.18096v1](http://arxiv.org/abs/2611.18096v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-13**|**A Multi-Layered AI Pipeline for BPMN Generation from Natural Language**|cs.CL|[2611.18157v1](http://arxiv.org/abs/2611.18157v1)|null|
+|**2026-11-13**|**VEPO: Mitigating Multilingual Hallucinations in LVLMs via Visual Evidence-guided Preference Optimization**|cs.CL|[2611.18096v1](http://arxiv.org/abs/2611.18096v1)|null|
 |**2026-11-12**|**An Integrated Architecture for Data-Efficient Real-Time Neural Imitation of Nonlinear Time-Optimal Model Predictive Control**|eess.SY, cs.LG, cs.RO|[2611.17005v1](http://arxiv.org/abs/2611.17005v1)|null|
 |**2026-11-12**|**EvenVLM: A Text and Multimodal Dataset for the Even Language with Vision-Language Fine-Tuning**|cs.CL|[2611.16500v1](http://arxiv.org/abs/2611.16500v1)|null|
 |**2026-11-12**|**Fine-Tuned Small Language Model for Synthetic Clinical Data Generation and Predictive Healthcare Analytics**|cs.AI|[2611.16460v1](http://arxiv.org/abs/2611.16460v1)|null|
@@ -224,11 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-09-30**|**MGhana-ST: A Low-Resource Speech Translation Dataset for Ghanaian Languages and an Analysis of Multilingual Training Trade-offs**|cs.CL|[2609.40041v2](http://arxiv.org/abs/2609.40041v2)|null|
 |**2026-09-30**|**AIMS: An Agentic AI Framework for Sim-to-Real Multi-Modal ISAC**|cs.AI, cs.MA|[2609.39964v2](http://arxiv.org/abs/2609.39964v2)|null|
 |**2026-09-30**|**Decoupled and Distilled: Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer for Few-Shot Class-Incremental Learning**|cs.LG|[2609.39390v1](http://arxiv.org/abs/2609.39390v1)|null|
-|**2026-09-30**|**Beyond Text: LLM-Based Dimensional Emotion Evaluation in Multimodal Dialogue**|cs.CL, cs.AI, cs.LG, cs.MM|[2609.39072v1](http://arxiv.org/abs/2609.39072v1)|null|
-|**2026-09-30**|**StateTree: Enhancing Long-Term Dialogue Reasoning via Reinforcement Learning**|cs.CL, cs.AI|[2609.38809v1](http://arxiv.org/abs/2609.38809v1)|null|
-|**2026-09-29**|**Towards Model as a Library: Offline, Community-Sourced AI for Low-Resource African Languages**|cs.AI, cs.CL, cs.HC|[2609.38574v1](http://arxiv.org/abs/2609.38574v1)|null|
 
-README omitted **596** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **599** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
