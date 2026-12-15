@@ -16857,11 +16857,11 @@
     },
     "2612.06575": {
       "id": "2612.06575",
-      "version": "2612.06575v1",
+      "version": "2612.06575v2",
       "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
       "authors": [
         "Yining Wu",
-        "Reyhaneh Hosseinpour",
+        "Reyhaneh Hosseinpourkhoshkbari",
         "Max Bareither",
         "Tianshu Du",
         "Caitlyn Pratt",
@@ -16869,14 +16869,14 @@
         "Ying Ding"
       ],
       "published": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-13",
       "categories": [
         "cs.CL",
         "cs.HC"
       ],
       "abstract": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimensions: target-emotion alignment and intensity control. We compare three prompt-based strategies (zero-shot, descriptive, and few-shot prompting) with activation-based vector injection for fear, sadness, and anger at mild and strong intensities in respiratory history-taking dialogues. The comparison is conducted on Qwen2.5-7B-Instruct (Qwen), with prompting additionally evaluated on two other models. Across 927 held-out clinician turns, GPT-5 evaluation shows higher overall target-emotion alignment for vector injection than the best prompt-based strategy on Qwen (51.4% versus 34.8%). However, few-shot prompting achieves higher intensity distinguishability for fear (83.0% versus 43.8%) and anger (78.9% versus 64.3%), whereas vector injection performs better for sadness. Steering efficacy also varies with dialogue position and emotion compatibility. Supplementary evaluation reveals lower clinical faithfulness under vector injection than the uninstructed baseline. These findings show that emotion-steering efficacy varies across methods, emotions, and dialogue contexts, and that stronger emotion alignment does not necessarily translate into better intensity control or clinical faithfulness.",
-      "abs_url": "http://arxiv.org/abs/2612.06575v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06575v1",
+      "abs_url": "http://arxiv.org/abs/2612.06575v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.06575v2",
       "code_url": null
     },
     "2612.08323": {
@@ -17310,6 +17310,128 @@
       "abstract": "With the advancement of industrial technology, intelligent fault diagnosis methods have been increasingly adopted for condition-based maintenance (CBM). However, these methods typically rely on large-scale training datasets, while in practice, acquiring sufficient fault samples is often infeasible due to the rarity and unpredictability of fault occurrences. Therefore, this situation leads to the issue of fault diagnosis with limited data, which significantly impacts the diagnostic accuracy and reliability. To solve the mentioned problem, a novel fault diagnosis model CycleML-AC based on Cycle-GAN is proposed in this study. Within the model agnostic meta learning (MAML) framework, this method constructs multiple different training subsets based on different tasks, which can be defined as different transformation between normal samples and different fault samples. After that, the training subsets are utilized to train the base learner based on Cycle-GAN. To address the issue of insufficient learning, an auxiliary classifier has been introduced into the model as another base learner, which imposes a domain-consistent constraint on the generator. Besides, this method also introduces feature transformation to build new training and testing set. By merging the hidden features from the trained classifier, a more distinctive representation is achieved, thereby enhancing subsequent fault diagnosis. The effectiveness of the proposed method is validated on three cases for fault diagnosis purpose. The results also indicate that the proposed method outperforms other fault diagnosis methods.",
       "abs_url": "http://arxiv.org/abs/2612.18241v1",
       "pdf_url": "https://arxiv.org/pdf/2612.18241v1",
+      "code_url": null
+    },
+    "2612.22789": {
+      "id": "2612.22789",
+      "version": "2612.22789v1",
+      "title": "When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri",
+      "authors": [
+        "Ernesto Garcia-Estrada",
+        "Carlos Escolano",
+        "José A. R. Fonollosa"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "When neural machine translation (MT) models are trained to generate intermediate morphosyntactic glosses before translating extremely low-resource languages, translation quality often fails to improve. Prior work attributes this bottleneck to inaccurate generated analyses, resting on an untested premise: that the model actually conditions on the intermediate gloss rather than producing it post hoc. Using a newly assembled corpus of 13,999 interlinear glossed Bribri items -- a vulnerable Chibchan language -- of which 4,082 are naturally occurring and the remainder rule-generated, we test this premise directly via causal tag perturbations. Standalone gloss supervision teaches a 4B decoder-only model to gloss existing text accurately, with diminishing returns beyond 25% of annotations, but yields no reliable direct translation gain. When trained to generate glosses inline before translating, the model does condition on the gloss in its prefix: single-tag corruptions shift target realizations in 25-43% of decodes (0% for unrelated edits). Crucially, adding standalone gloss supervision more than doubles gloss adherence (66-88% flips) without improving self-generated inline glosses, degrading translation (-1.4 to -2.6 chrF across two seeds). Glossing existing text is annotation, whereas generating an intermediate gloss from the source language is planning; strengthening adherence to an unimproved plan amplifies its errors.",
+      "abs_url": "http://arxiv.org/abs/2612.22789v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22789v1",
+      "code_url": null
+    },
+    "2612.22722": {
+      "id": "2612.22722",
+      "version": "2612.22722v1",
+      "title": "LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages",
+      "authors": [
+        "Aayush Neupane",
+        "Janak Sharma"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Large language models write much worse code in low-resource programming languages, which have little public code to learn from. We ask whether they also lose the ability to judge code in these languages, that is, to tell a correct program from an incorrect one. We test six open models ranging from 2B to 27B parameters on HumanEval and MBPP problems across 18 programming languages from MultiPL-E. We find that writing accuracy falls steeply as public code becomes scarce, but judging skill falls much less. In the three rarest languages, OCaml, D, and Racket, Qwen3.5-9B retains only 26% of its Python writing accuracy but 76% of its Python judging skill. This gap is reliable for five of six models on HumanEval and all six on MBPP, and it shrinks as models grow. We also test whether judging can improve code generation. Among ten generated programs, selecting the compiling program with the highest judge score improves accuracy by up to 16 percentage points over random selection among compiling programs in the three rarest languages.",
+      "abs_url": "http://arxiv.org/abs/2612.22722v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22722v1",
+      "code_url": null
+    },
+    "2612.21877": {
+      "id": "2612.21877",
+      "version": "2612.21877v1",
+      "title": "Beyond Concatenation: Cross-Modal Attention with Gated Fusion and Transformer Encoders for Urdu Multimodal Hate Speech Detection",
+      "authors": [
+        "Saqib Hussain Bangash",
+        "Tila Muhammad",
+        "Muhammad Haris Imran",
+        "Javaria Fatima",
+        "Muhammad Atif Saeed"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Hate speech in low resource languages often hides inside memes, where a short text and an image only turn abusive together. Saddozai et al. built a detector for Urdu tweets on MMHS11K using BiLSTMs for the tweet and image text and EfficientNetB1 for the image, joined by concatenation, and reported 81.5% accuracy for Urdu and 75.3% for English. We study that system along three lines. First, we replace concatenation with cross-modal attention and gated fusion, which weights the three sources for each sample and switches off the image text source when it is missing, as it is in 72.7% of the data. Second, following the authors' future work, we replace the encoders with XLM-RoBERTa for both text sources and a Vision Transformer for the image. Third, we compare early, intermediate, and late fusion on the same encoders, split, and seeds. On the original encoders, our fusion and concatenation are tied within noise over three seeds (80.20% and 80.32%). With Transformer encoders, early fusion reaches 87.73% +/- 0.44, intermediate fusion drops to 81.86% +/- 3.84, and late fusion reaches 87.95% averaged over three training seeds, 6.45 points above the baseline paper. The same late fusion system on the English translation columns reaches 87.30% +/- 0.39, 12.00 points above the baseline English result. The gains come mainly from the encoders and decision level fusion, not from the early fusion rule alone. We report all comparisons, including significance tests and the negative intermediate fusion result.",
+      "abs_url": "http://arxiv.org/abs/2612.21877v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.21877v1",
+      "code_url": null
+    },
+    "2612.20129": {
+      "id": "2612.20129",
+      "version": "2612.20129v1",
+      "title": "Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation",
+      "authors": [
+        "Ahmed Faraz",
+        "Wazir Ali"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Multilingual neural machine translation models such as NLLB-200 support Sindhi, but their training data are dominated by formal and web-crawled text, limiting their ability to translate conversational and dialogue-oriented Sindhi. To the best of our knowledge, no publicly available conversational Sindhi-English parallel corpus has been developed specifically for this setting. We address this gap by constructing a conversational Sindhi-English parallel corpus from 142 printed Sindhi books, comprising novels and short stories. The corpus construction pipeline combines image preprocessing, Tesseract-based OCR, rule-based dialogue filtering, and large language model (LLM)-assisted correction, translation, and contextual labelling. The resulting corpus contains 35{,}411 sentence pairs distributed across ten context categories. We further adapt the 1.3B-parameter NLLB-200 model using low-rank adaptation (LoRA) on a single NVIDIA T4 GPU. Before training, we perform Unicode normalization to correct visually confusable characters and rebalance the training data across context categories. On a held-out conversational test set, the adapted model achieves a SacreBLEU score of 53.90, compared with 26.74 for the unadapted NLLB-200 model, representing an absolute improvement of 27.16 BLEU points. Qualitative analysis further shows that adaptation reduces the generation of hallucinated and archaic English observed for idiomatic Sindhi inputs. We release the corpus and adapted model weights and discuss the limitations of the proposed resource and approach.",
+      "abs_url": "http://arxiv.org/abs/2612.20129v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.20129v1",
+      "code_url": null
+    },
+    "2612.19690": {
+      "id": "2612.19690",
+      "version": "2612.19690v1",
+      "title": "Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models",
+      "authors": [
+        "Haonan Yuan",
+        "Qingyun Sun",
+        "Jingsheng Zhang",
+        "Xingcheng Fu",
+        "Tianyu Chen",
+        "Peng Cui",
+        "Jianxin Li"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Graph Foundation Models seek to transfer knowledge across diverse graph domains and tasks, yet their generalization and scaling abilities remain largely limited by the absence of a unified and extensible token interface. Although the great success of Large Language Models suggests tokenization as a simple but powerful scaling principle, graph tokens differ fundamentally from language tokens: they lack explicit supervision, emerge at multiple structural scales, and vary with target contexts, which makes the finite and discrete graph vocabulary set insufficient for modeling the open and continuous space of transferable graph semantics. To address these challenges, we propose FlowGFM, a token-flow framework that conditionally generates context-aware graph tokens in a continuous embedding space for few-shot GFM adaptation. To learn a transferable token interface without explicit token-level supervision, we propose a self-supervised pre-training mechanism to construct a multi-scale token memory. To extrapolate from the finite graph vocabulary set to an open token space, we establish the conditional continuous flow over token embeddings for contextual token generation. To selectively inject generated tokens without introducing negative transfer, we introduce sparse-attentive token prompting for contextual fine-tuning. Extensive experiments on extreme few-shot node and graph classification tasks demonstrate that FlowGFM outperforms 16 state-of-the-art baselines on seven benchmarks in terms of effectiveness, robustness, and efficiency.",
+      "abs_url": "http://arxiv.org/abs/2612.19690v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19690v1",
+      "code_url": null
+    },
+    "2612.22753": {
+      "id": "2612.22753",
+      "version": "2612.22753v1",
+      "title": "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation",
+      "authors": [
+        "Sarina Xi",
+        "Tengyang Xie"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ],
+      "abstract": "Sample-efficient offline reinforcement learning with function approximation has attracted growing interest. However, how its sample complexity depends on the horizon remains unsettled. For a $γ$-discounted Markov decision process with effective horizon $H=1/(1-γ)$, under assumptions that allow polynomial sample complexity, the known bounds range from $H$ to $H^4$ for an $\\varepsilon V_{\\max}$-optimal policy, where $V_{\\max} := R_{\\max} H$. The two benchmark guarantees are $H^2$ for MSBO and $H^4$ for FQI, while the tightest lower bound is linear in $H$, inherited from the tabular setting. These gaps raise the question of what underlies such horizon differences. We show that one factor of $H$ is information-theoretic and is from offline data under function approximation, and two more arise from using the last iterate policy of non-convergent FQI iterates. Concretely, under a realizable and Bellman complete function class, and concentrability: (i) Under function approximation, sample complexity linear in $H$ is sufficient for a learner with generative access. However, a learner with only offline data needs $Ω(H^2\\ln(1/δ)/\\varepsilon^2)$ samples. This holds even for a class with only two candidate functions. The gap arises as sparse offline data can hide the informative states, which generative access reveals through repeated sampling. (ii) FQI with its standard output, the stationary greedy policy of its last iterate, has worst-case sample complexity $Ω(H^4\\ln(1/δ)/\\varepsilon^2)$, thus its known guarantee is tight. Our assumptions rule out typical sources of non-convergence. We show that under exact ERM, sampling noise alone can sustain a non-convergent cycle with large Bellman target drift, leading to the extra $H^2$. A known non-stationary policy built from the same iterates removes this drift and attains the $H^2$ dependence.",
+      "abs_url": "http://arxiv.org/abs/2612.22753v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22753v1",
       "code_url": null
     }
   }

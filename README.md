@@ -7,21 +7,27 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **799**
-- Recent 30 days: **53**
-- Older than 30 days: **746**
+- Total papers in JSON: **805**
+- Recent 30 days: **57**
+- Older than 30 days: **748**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**|cs.CL, cs.AI|[2612.22789v1](http://arxiv.org/abs/2612.22789v1)|null|
+|**2026-12-14**|**Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation**|cs.LG, cs.AI, stat.ML|[2612.22753v1](http://arxiv.org/abs/2612.22753v1)|null|
+|**2026-12-14**|**LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages**|cs.CL|[2612.22722v1](http://arxiv.org/abs/2612.22722v1)|null|
+|**2026-12-14**|**Beyond Concatenation: Cross-Modal Attention with Gated Fusion and Transformer Encoders for Urdu Multimodal Hate Speech Detection**|cs.AI, cs.CL|[2612.21877v1](http://arxiv.org/abs/2612.21877v1)|null|
+|**2026-12-12**|**Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation**|cs.CL|[2612.20129v1](http://arxiv.org/abs/2612.20129v1)|null|
+|**2026-12-12**|**Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models**|cs.CL, cs.AI|[2612.19690v1](http://arxiv.org/abs/2612.19690v1)|null|
 |**2026-12-11**|**A diffusion model based on quantum-channel corruption: Application to oral cancer images**|quant-ph, cs.AI, cs.LG|[2612.18757v1](http://arxiv.org/abs/2612.18757v1)|null|
 |**2026-12-11**|**Kernel Dispersing Diffusion Sampling**|stat.ML, cs.LG|[2612.18414v1](http://arxiv.org/abs/2612.18414v1)|null|
 |**2026-12-11**|**A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis**|cs.LG|[2612.18241v1](http://arxiv.org/abs/2612.18241v1)|null|
@@ -42,7 +48,7 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-12-06**|**Trace Triage: Learning to Route Recovery for Failed Agent Executions**|cs.LG, cs.AI|[2612.09291v1](http://arxiv.org/abs/2612.09291v1)|null|
 |**2026-12-05**|**Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design**|cs.NE, cs.AI, math.OC|[2612.11831v1](http://arxiv.org/abs/2612.11831v1)|null|
 |**2026-12-04**|**Speech-to-Text Translation for Swahili**|cs.AI, cs.CL|[2612.08323v1](http://arxiv.org/abs/2612.08323v1)|null|
-|**2026-12-03**|**Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients**|cs.CL, cs.HC|[2612.06575v1](http://arxiv.org/abs/2612.06575v1)|null|
+|**2026-12-03**|**Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients**|cs.CL, cs.HC|[2612.06575v2](http://arxiv.org/abs/2612.06575v2)|null|
 |**2026-12-02**|**Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning**|cs.CL|[2612.03953v1](http://arxiv.org/abs/2612.03953v1)|null|
 |**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|cs.LG|[2612.02229v1](http://arxiv.org/abs/2612.02229v1)|null|
 |**2026-11-29**|**Mitigating Data Scarcity for Low-Resource Discourse Classification via Large Language Model-Driven Cross-Lingual Synthetic Generation**|cs.AI|[2611.39731v1](http://arxiv.org/abs/2611.39731v1)|null|
@@ -73,13 +79,13 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-17**|**Cross-cultural Adaptation of Recipes for Low-Resource Languages: A Benchmark and Multilingual Culinary Lexicon for Hausa, Yorùbá, and Igbo**|cs.CL, cs.AI|[2611.22708v1](http://arxiv.org/abs/2611.22708v1)|null|
 |**2026-11-17**|**Towards Data-Efficient, Real-Time World Models**|cs.AI|[2611.22497v1](http://arxiv.org/abs/2611.22497v1)|null|
 |**2026-11-15**|**Attribute or Abstain: Evaluating Evidence-Grounded Retrieval on the Low-Resource African Business Web**|cs.CL, cs.IR|[2611.19900v1](http://arxiv.org/abs/2611.19900v1)|null|
-|**2026-11-14**|**STaSBO: LLM-Guided Strategy Planning and Configuration Selection for Bayesian Optimization**|cs.AI|[2611.19214v1](http://arxiv.org/abs/2611.19214v1)|null|
-|**2026-11-14**|**A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech**|cs.CL|[2611.19145v1](http://arxiv.org/abs/2611.19145v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-14**|**STaSBO: LLM-Guided Strategy Planning and Configuration Selection for Bayesian Optimization**|cs.AI|[2611.19214v1](http://arxiv.org/abs/2611.19214v1)|null|
+|**2026-11-14**|**A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech**|cs.CL|[2611.19145v1](http://arxiv.org/abs/2611.19145v1)|null|
 |**2026-11-13**|**A Multi-Layered AI Pipeline for BPMN Generation from Natural Language**|cs.CL|[2611.18157v1](http://arxiv.org/abs/2611.18157v1)|null|
 |**2026-11-13**|**VEPO: Mitigating Multilingual Hallucinations in LVLMs via Visual Evidence-guided Preference Optimization**|cs.CL|[2611.18096v1](http://arxiv.org/abs/2611.18096v1)|null|
 |**2026-11-12**|**An Integrated Architecture for Data-Efficient Real-Time Neural Imitation of Nonlinear Time-Optimal Model Predictive Control**|eess.SY, cs.LG, cs.RO|[2611.17005v1](http://arxiv.org/abs/2611.17005v1)|null|
@@ -221,14 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-01**|**Fine-Grained Emotion Classification from Mobile App Reviews: An Empirical Study with Large Language Models**|cs.CL, cs.IR, cs.SE|[2610.03802v1](http://arxiv.org/abs/2610.03802v1)|null|
 |**2026-10-01**|**How To Train Your World Model: Fine-tuning vs RAG for LM-based World Modeling**|cs.AI|[2610.02542v1](http://arxiv.org/abs/2610.02542v1)|null|
 |**2026-10-01**|**Social bot detection in the age of ChatGPT: Challenges and opportunities**|cs.CY, cs.CL|[2610.02386v1](http://arxiv.org/abs/2610.02386v1)|null|
-|**2026-10-01**|**Precision over Scale: A Polish-Silesian Benchmark and a Translation System Outperforming Open-Source and Commercial Models**|cs.CL|[2610.01082v2](http://arxiv.org/abs/2610.01082v2)|null|
-|**2026-09-30**|**On-the-fly Weight Generation: A Hypernetwork Proof of Concept on ARC-1D**|cs.LG, cs.AI|[2610.00820v1](http://arxiv.org/abs/2610.00820v1)|null|
-|**2026-09-30**|**LLM-as-a-Judge for Low-Resource Languages: Adapting Ragas and Comparative Ranking for Romanian**|cs.CL|[2610.00406v1](http://arxiv.org/abs/2610.00406v1)|null|
-|**2026-09-30**|**MGhana-ST: A Low-Resource Speech Translation Dataset for Ghanaian Languages and an Analysis of Multilingual Training Trade-offs**|cs.CL|[2609.40041v2](http://arxiv.org/abs/2609.40041v2)|null|
-|**2026-09-30**|**AIMS: An Agentic AI Framework for Sim-to-Real Multi-Modal ISAC**|cs.AI, cs.MA|[2609.39964v2](http://arxiv.org/abs/2609.39964v2)|null|
-|**2026-09-30**|**Decoupled and Distilled: Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer for Few-Shot Class-Incremental Learning**|cs.LG|[2609.39390v1](http://arxiv.org/abs/2609.39390v1)|null|
 
-README omitted **599** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **605** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
