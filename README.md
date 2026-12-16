@@ -7,21 +7,22 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **805**
+- Total papers in JSON: **806**
 - Recent 30 days: **57**
-- Older than 30 days: **748**
+- Older than 30 days: **749**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning**|cs.CL|[2612.23864v1](http://arxiv.org/abs/2612.23864v1)|null|
 |**2026-12-14**|**When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**|cs.CL, cs.AI|[2612.22789v1](http://arxiv.org/abs/2612.22789v1)|null|
 |**2026-12-14**|**Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation**|cs.LG, cs.AI, stat.ML|[2612.22753v1](http://arxiv.org/abs/2612.22753v1)|null|
 |**2026-12-14**|**LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages**|cs.CL|[2612.22722v1](http://arxiv.org/abs/2612.22722v1)|null|
@@ -78,12 +79,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-17**|**High-Dimensional Black-Box Optimization via Guidance Sampling of Diffusion Models**|cs.LG, cs.AI|[2611.22965v1](http://arxiv.org/abs/2611.22965v1)|null|
 |**2026-11-17**|**Cross-cultural Adaptation of Recipes for Low-Resource Languages: A Benchmark and Multilingual Culinary Lexicon for Hausa, Yorùbá, and Igbo**|cs.CL, cs.AI|[2611.22708v1](http://arxiv.org/abs/2611.22708v1)|null|
 |**2026-11-17**|**Towards Data-Efficient, Real-Time World Models**|cs.AI|[2611.22497v1](http://arxiv.org/abs/2611.22497v1)|null|
-|**2026-11-15**|**Attribute or Abstain: Evaluating Evidence-Grounded Retrieval on the Low-Resource African Business Web**|cs.CL, cs.IR|[2611.19900v1](http://arxiv.org/abs/2611.19900v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-15**|**Attribute or Abstain: Evaluating Evidence-Grounded Retrieval on the Low-Resource African Business Web**|cs.CL, cs.IR|[2611.19900v1](http://arxiv.org/abs/2611.19900v1)|null|
 |**2026-11-14**|**STaSBO: LLM-Guided Strategy Planning and Configuration Selection for Bayesian Optimization**|cs.AI|[2611.19214v1](http://arxiv.org/abs/2611.19214v1)|null|
 |**2026-11-14**|**A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech**|cs.CL|[2611.19145v1](http://arxiv.org/abs/2611.19145v1)|null|
 |**2026-11-13**|**A Multi-Layered AI Pipeline for BPMN Generation from Natural Language**|cs.CL|[2611.18157v1](http://arxiv.org/abs/2611.18157v1)|null|
@@ -226,9 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-02**|**Enhancing Biomedical Named Entity Recognition via Multiple Programming Languages Instruction Tuning and Ensemble Method**|cs.CL|[2610.02949v3](http://arxiv.org/abs/2610.02949v3)|null|
 |**2026-10-01**|**Fine-Grained Emotion Classification from Mobile App Reviews: An Empirical Study with Large Language Models**|cs.CL, cs.IR, cs.SE|[2610.03802v1](http://arxiv.org/abs/2610.03802v1)|null|
 |**2026-10-01**|**How To Train Your World Model: Fine-tuning vs RAG for LM-based World Modeling**|cs.AI|[2610.02542v1](http://arxiv.org/abs/2610.02542v1)|null|
-|**2026-10-01**|**Social bot detection in the age of ChatGPT: Challenges and opportunities**|cs.CY, cs.CL|[2610.02386v1](http://arxiv.org/abs/2610.02386v1)|null|
 
-README omitted **605** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **606** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
