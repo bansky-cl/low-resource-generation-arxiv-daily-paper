@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **808**
-- Recent 30 days: **59**
-- Older than 30 days: **749**
+- Recent 30 days: **53**
+- Older than 30 days: **755**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -75,17 +75,17 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-19**|**From Data Alignment to Parameter Generation: Few-Shot Cross-City Traffic Prediction with Conditional Diffusion**|cs.LG|[2611.25592v1](http://arxiv.org/abs/2611.25592v1)|**[code](https://github.com/LingoodBoy/CDPG)**|
 |**2026-11-18**|**Large Language Models or AI Agents for English to Arabic Translation? An assessment on WikiEn-Ar190**|cs.CL|[2611.24588v1](http://arxiv.org/abs/2611.24588v1)|null|
 |**2026-11-18**|**Compression Effects on Low-Resource Multilingual Translation**|cs.CL|[2611.24043v1](http://arxiv.org/abs/2611.24043v1)|null|
+
+## Older Than 30 Days
+
+|Date|Title|Categories|PDF|Code|
+|---|---|---|---|---|
 |**2026-11-17**|**VidRouteBench: A Benchmark for Budgeted Video-Generation Routing**|cs.CV, cs.CL|[2611.28099v2](http://arxiv.org/abs/2611.28099v2)|null|
 |**2026-11-17**|**LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese**|cs.AI, cs.IR|[2611.23454v1](http://arxiv.org/abs/2611.23454v1)|null|
 |**2026-11-17**|**MoE--LoRA Methods for Multilingual Adaptation: A Systematic Empirical Study**|cs.CL, cs.LG|[2611.23158v3](http://arxiv.org/abs/2611.23158v3)|null|
 |**2026-11-17**|**High-Dimensional Black-Box Optimization via Guidance Sampling of Diffusion Models**|cs.LG, cs.AI|[2611.22965v1](http://arxiv.org/abs/2611.22965v1)|null|
 |**2026-11-17**|**Cross-cultural Adaptation of Recipes for Low-Resource Languages: A Benchmark and Multilingual Culinary Lexicon for Hausa, Yorùbá, and Igbo**|cs.CL, cs.AI|[2611.22708v1](http://arxiv.org/abs/2611.22708v1)|null|
 |**2026-11-17**|**Towards Data-Efficient, Real-Time World Models**|cs.AI|[2611.22497v1](http://arxiv.org/abs/2611.22497v1)|null|
-
-## Older Than 30 Days
-
-|Date|Title|Categories|PDF|Code|
-|---|---|---|---|---|
 |**2026-11-15**|**Attribute or Abstain: Evaluating Evidence-Grounded Retrieval on the Low-Resource African Business Web**|cs.CL, cs.IR|[2611.19900v1](http://arxiv.org/abs/2611.19900v1)|null|
 |**2026-11-14**|**STaSBO: LLM-Guided Strategy Planning and Configuration Selection for Bayesian Optimization**|cs.AI|[2611.19214v1](http://arxiv.org/abs/2611.19214v1)|null|
 |**2026-11-14**|**A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech**|cs.CL|[2611.19145v1](http://arxiv.org/abs/2611.19145v1)|null|
