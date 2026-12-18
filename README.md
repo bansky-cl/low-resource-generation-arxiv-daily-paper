@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **808**
-- Recent 30 days: **53**
+- Total papers in JSON: **809**
+- Recent 30 days: **54**
 - Older than 30 days: **755**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,6 +22,7 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models**|cs.CL, cs.LG|[2612.28365v1](http://arxiv.org/abs/2612.28365v1)|null|
 |**2026-12-16**|**NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex**|cs.LG, cs.CL|[2612.27110v1](http://arxiv.org/abs/2612.27110v1)|null|
 |**2026-12-15**|**CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory**|cs.AI|[2612.25402v1](http://arxiv.org/abs/2612.25402v1)|null|
 |**2026-12-15**|**Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning**|cs.CL|[2612.23864v1](http://arxiv.org/abs/2612.23864v1)|null|
@@ -41,7 +42,7 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-12-09**|**QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States**|quant-ph, cs.AI|[2612.14451v1](http://arxiv.org/abs/2612.14451v1)|null|
 |**2026-12-09**|**Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects**|cs.CL, cs.AI, cs.LG|[2612.14333v1](http://arxiv.org/abs/2612.14333v1)|null|
 |**2026-12-08**|**Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies**|cs.RO, cs.AI, cs.LG|[2612.13884v1](http://arxiv.org/abs/2612.13884v1)|null|
-|**2026-12-08**|**WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**|cs.CL|[2612.13565v1](http://arxiv.org/abs/2612.13565v1)|**[code](https://github.com/formallinguist/Icon_2026)**|
+|**2026-12-08**|**WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**|cs.CL|[2612.13565v2](http://arxiv.org/abs/2612.13565v2)|**[code](https://github.com/formallinguist/Icon_2026)**|
 |**2026-12-08**|**Advancing broad learning through structured feature generation**|cs.LG, cs.AI|[2612.12941v1](http://arxiv.org/abs/2612.12941v1)|null|
 |**2026-12-07**|**SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance**|cs.CL|[2612.11378v1](http://arxiv.org/abs/2612.11378v1)|null|
 |**2026-12-07**|**VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems**|eess.SY, cs.LG|[2612.10678v1](http://arxiv.org/abs/2612.10678v1)|null|
@@ -226,9 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-02**|**Multilingual GSM-Symbolic: What determines capability transfer across languages?**|cs.AI, cs.CL|[2610.03367v2](http://arxiv.org/abs/2610.03367v2)|null|
 |**2026-10-02**|**Geometry Meets Physics: Data-Efficient Pre-Training for Unstructured Neural PDE Solvers**|cs.AI|[2610.03363v3](http://arxiv.org/abs/2610.03363v3)|**[code](https://github.com/tum-pbs/GMP)**|
 |**2026-10-02**|**Predicting Steering Vectors and Adapter Weights for Few-Shot Author-Style Transfer**|cs.CL, cs.AI|[2610.03163v1](http://arxiv.org/abs/2610.03163v1)|null|
-|**2026-10-02**|**Enhancing Biomedical Named Entity Recognition via Multiple Programming Languages Instruction Tuning and Ensemble Method**|cs.CL|[2610.02949v3](http://arxiv.org/abs/2610.02949v3)|null|
 
-README omitted **608** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **609** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors

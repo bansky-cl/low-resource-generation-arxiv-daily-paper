@@ -17083,22 +17083,23 @@
     },
     "2612.13565": {
       "id": "2612.13565",
-      "version": "2612.13565v1",
+      "version": "2612.13565v2",
       "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
       "authors": [
         "Ravi Kiran Chikkala",
+        "Sukannya Purkayastha",
         "Jemsungba Walling",
         "Lennart Keller",
         "Goran Glavaš"
       ],
       "published": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-17",
       "categories": [
         "cs.CL"
       ],
       "abstract": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. Our submitted systems are based on Sarvam-30B and Gemma-3-12B, fine-tuned jointly across 12 translation directions using native scripts. Our team, WüNLP, secured first place in the unconstrained track, achieving the best performance across all 12 translation directions. The code for our experiments is publicly available at https://github.com/formallinguist/Icon_2026.",
-      "abs_url": "http://arxiv.org/abs/2612.13565v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13565v1",
+      "abs_url": "http://arxiv.org/abs/2612.13565v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.13565v2",
       "code_url": "https://github.com/formallinguist/Icon_2026"
     },
     "2612.11831": {
@@ -17494,6 +17495,27 @@
       "abstract": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structured-data generation. We introduce Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware, training-free, modular framework that separates structured synthesis from free-text generation. A differentially private non-parametric Gaussian copula generates structured columns independently, while an LLM module synthesizes free text using retrieved examples that serve as few-shot context, shaping length, vocabulary, style, and content without fine-tuning on each data set or accessing sensitive records. NIFTSy supports the generation of diverse free-text column types with the use of local or hosted LLMs. Across nine data sets, NIFTSy generally achieves higher structured fidelity than the evaluated fine-tuned LLM baseline. Retrieved examples outperform random and no examples in distribution and consistency with the structured attributes. Our evaluation reveals trade-offs across metrics and substantial variation among LLM judges, highlighting the need for complementary measures and multiple judges to assess synthetic-data quality.",
       "abs_url": "http://arxiv.org/abs/2612.27110v1",
       "pdf_url": "https://arxiv.org/pdf/2612.27110v1",
+      "code_url": null
+    },
+    "2612.28365": {
+      "id": "2612.28365",
+      "version": "2612.28365v1",
+      "title": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models",
+      "authors": [
+        "Oguzhan Katar",
+        "Emre Yilmaz",
+        "Mustafa Ulas",
+        "Ozal Yildirim"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Bilge is a family of open-weight Turkish-first models released in December 2026 by BİLGEM, the informatics and information security research centre of the Scientific and Technological Research Council of Türkiye. We evaluate its three downloadable models, a 9-billion-parameter base model, a 27-billion-parameter translation model and a 1.3-billion-parameter embedding model, against open peers under one protocol. The base model is compared with six peers on 13 Turkish and 7 English benchmarks (72,901 questions per model) with identical prompts, 32-bit scoring and paired tests corrected for multiple comparisons. Bilge-9B-base has the highest accuracy on Turkish grammatical minimal pairs by total sentence probability (95.4%), ranks first or second on four commonsense and completion sets, two of them prepared by its publisher, and needs 1.41 tokens per Turkish word against 2.15 to 2.54 for its peers. It ranks fourth of seven on the Turkish average (65.0%; 95% rank interval 3 to 5) and seventh on the English average (60.2%). On four matched tasks it scores on average 0.9 points lower in Turkish than in English (fourth and seventh of seven), whereas its peers score 9 to 16 points lower. The order of the models on its model card is reproduced with length-normalized scoring of the full answers, but not when one set is presented with option letters, and few-shot mathematics in Turkish requires switching off the shipped repetition penalty. The training split of one publisher set is more familiar to the model than the test split. The translation model renders 44.1% of entity names correctly on a publisher set, against 32.9 to 36.4% for its peers, and the embedding model is in a leading group of four among seven on 15 Turkish tasks. We suggest steps for the next versions and derive lessons for evaluating language-specific models. Prompts, results and scripts accompany the paper.",
+      "abs_url": "http://arxiv.org/abs/2612.28365v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28365v1",
       "code_url": null
     }
   }
