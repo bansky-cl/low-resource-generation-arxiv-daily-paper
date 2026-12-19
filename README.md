@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.19
+## Updated on 2026.12.20
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **809**
-- Recent 30 days: **52**
-- Older than 30 days: **757**
+- Recent 30 days: **50**
+- Older than 30 days: **759**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -72,13 +72,13 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-20**|**PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks**|cs.CV, cs.AI, cs.CL, cs.LG|[2611.27521v2](http://arxiv.org/abs/2611.27521v2)|**[code](https://github.com/ghesil/pamuk_bench)**|
 |**2026-11-20**|**Breaking the Barrier of Hard Samples: A Data-Centric Approach to Synthetic Data for Medical Tasks**|cs.LG|[2611.27511v1](http://arxiv.org/abs/2611.27511v1)|null|
 |**2026-11-20**|**ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification**|cs.CL, cs.LG|[2611.27421v1](http://arxiv.org/abs/2611.27421v1)|null|
-|**2026-11-19**|**Modeling Attributional Style at Scale: A Dataset and Analysis for Psychological Attribution Assessment and Reframing**|cs.CL, cs.AI, cs.CY|[2611.26900v1](http://arxiv.org/abs/2611.26900v1)|**[code](https://github.com/qzhou711/ASTD)**|
-|**2026-11-19**|**From Data Alignment to Parameter Generation: Few-Shot Cross-City Traffic Prediction with Conditional Diffusion**|cs.LG|[2611.25592v1](http://arxiv.org/abs/2611.25592v1)|**[code](https://github.com/LingoodBoy/CDPG)**|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-19**|**Modeling Attributional Style at Scale: A Dataset and Analysis for Psychological Attribution Assessment and Reframing**|cs.CL, cs.AI, cs.CY|[2611.26900v1](http://arxiv.org/abs/2611.26900v1)|**[code](https://github.com/qzhou711/ASTD)**|
+|**2026-11-19**|**From Data Alignment to Parameter Generation: Few-Shot Cross-City Traffic Prediction with Conditional Diffusion**|cs.LG|[2611.25592v1](http://arxiv.org/abs/2611.25592v1)|**[code](https://github.com/LingoodBoy/CDPG)**|
 |**2026-11-18**|**Large Language Models or AI Agents for English to Arabic Translation? An assessment on WikiEn-Ar190**|cs.CL|[2611.24588v1](http://arxiv.org/abs/2611.24588v1)|null|
 |**2026-11-18**|**Compression Effects on Low-Resource Multilingual Translation**|cs.CL|[2611.24043v1](http://arxiv.org/abs/2611.24043v1)|null|
 |**2026-11-17**|**VidRouteBench: A Benchmark for Budgeted Video-Generation Routing**|cs.CV, cs.CL|[2611.28099v2](http://arxiv.org/abs/2611.28099v2)|null|
