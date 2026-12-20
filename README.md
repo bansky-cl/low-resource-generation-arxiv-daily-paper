@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **809**
-- Recent 30 days: **50**
-- Older than 30 days: **759**
+- Recent 30 days: **46**
+- Older than 30 days: **763**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -68,15 +68,15 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-23**|**DUET: Dual-MDL Unsupervised Entropy-Trie Segmentation for Low-Resource Languages**|cs.CL|[2611.30273v1](http://arxiv.org/abs/2611.30273v1)|null|
 |**2026-11-23**|**Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning**|cs.LG|[2611.29950v1](http://arxiv.org/abs/2611.29950v1)|null|
 |**2026-11-22**|**Diversity in Unity, Theory in Practice: Hierarchical Multitask Benchmarks for Chinese Minority Languages**|cs.CL|[2611.29635v1](http://arxiv.org/abs/2611.29635v1)|null|
-|**2026-11-20**|**Model Carving: Training Transformers That Optimize Their Own Topology**|cs.LG, cs.AI|[2611.27962v1](http://arxiv.org/abs/2611.27962v1)|null|
-|**2026-11-20**|**PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks**|cs.CV, cs.AI, cs.CL, cs.LG|[2611.27521v2](http://arxiv.org/abs/2611.27521v2)|**[code](https://github.com/ghesil/pamuk_bench)**|
-|**2026-11-20**|**Breaking the Barrier of Hard Samples: A Data-Centric Approach to Synthetic Data for Medical Tasks**|cs.LG|[2611.27511v1](http://arxiv.org/abs/2611.27511v1)|null|
-|**2026-11-20**|**ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification**|cs.CL, cs.LG|[2611.27421v1](http://arxiv.org/abs/2611.27421v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-20**|**Model Carving: Training Transformers That Optimize Their Own Topology**|cs.LG, cs.AI|[2611.27962v1](http://arxiv.org/abs/2611.27962v1)|null|
+|**2026-11-20**|**PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks**|cs.CV, cs.AI, cs.CL, cs.LG|[2611.27521v2](http://arxiv.org/abs/2611.27521v2)|**[code](https://github.com/ghesil/pamuk_bench)**|
+|**2026-11-20**|**Breaking the Barrier of Hard Samples: A Data-Centric Approach to Synthetic Data for Medical Tasks**|cs.LG|[2611.27511v1](http://arxiv.org/abs/2611.27511v1)|null|
+|**2026-11-20**|**ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification**|cs.CL, cs.LG|[2611.27421v1](http://arxiv.org/abs/2611.27421v1)|null|
 |**2026-11-19**|**Modeling Attributional Style at Scale: A Dataset and Analysis for Psychological Attribution Assessment and Reframing**|cs.CL, cs.AI, cs.CY|[2611.26900v1](http://arxiv.org/abs/2611.26900v1)|**[code](https://github.com/qzhou711/ASTD)**|
 |**2026-11-19**|**From Data Alignment to Parameter Generation: Few-Shot Cross-City Traffic Prediction with Conditional Diffusion**|cs.LG|[2611.25592v1](http://arxiv.org/abs/2611.25592v1)|**[code](https://github.com/LingoodBoy/CDPG)**|
 |**2026-11-18**|**Large Language Models or AI Agents for English to Arabic Translation? An assessment on WikiEn-Ar190**|cs.CL|[2611.24588v1](http://arxiv.org/abs/2611.24588v1)|null|
