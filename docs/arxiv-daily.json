@@ -17459,7 +17459,7 @@
     },
     "2612.25402": {
       "id": "2612.25402",
-      "version": "2612.25402v1",
+      "version": "2612.25402v2",
       "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
       "authors": [
         "Marzieh Karimi",
@@ -17467,13 +17467,13 @@
         "Alireza Basiri"
       ],
       "published": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "categories": [
         "cs.AI"
       ],
       "abstract": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Query Representation and Reformulation Agent to generate diverse representations of legal information needs, a Graph-Based Experiential Memory built from historical legal consultations to capture practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%. These results demonstrate that integrating multi-agent query transformation with graph-based experiential knowledge provides an effective approach for improving legal retrieval and reasoning in low-resource legal domains.",
-      "abs_url": "http://arxiv.org/abs/2612.25402v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25402v1",
+      "abs_url": "http://arxiv.org/abs/2612.25402v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.25402v2",
       "code_url": null
     },
     "2612.27110": {
@@ -17516,6 +17516,53 @@
       "abstract": "Bilge is a family of open-weight Turkish-first models released in December 2026 by BİLGEM, the informatics and information security research centre of the Scientific and Technological Research Council of Türkiye. We evaluate its three downloadable models, a 9-billion-parameter base model, a 27-billion-parameter translation model and a 1.3-billion-parameter embedding model, against open peers under one protocol. The base model is compared with six peers on 13 Turkish and 7 English benchmarks (72,901 questions per model) with identical prompts, 32-bit scoring and paired tests corrected for multiple comparisons. Bilge-9B-base has the highest accuracy on Turkish grammatical minimal pairs by total sentence probability (95.4%), ranks first or second on four commonsense and completion sets, two of them prepared by its publisher, and needs 1.41 tokens per Turkish word against 2.15 to 2.54 for its peers. It ranks fourth of seven on the Turkish average (65.0%; 95% rank interval 3 to 5) and seventh on the English average (60.2%). On four matched tasks it scores on average 0.9 points lower in Turkish than in English (fourth and seventh of seven), whereas its peers score 9 to 16 points lower. The order of the models on its model card is reproduced with length-normalized scoring of the full answers, but not when one set is presented with option letters, and few-shot mathematics in Turkish requires switching off the shipped repetition penalty. The training split of one publisher set is more familiar to the model than the test split. The translation model renders 44.1% of entity names correctly on a publisher set, against 32.9 to 36.4% for its peers, and the embedding model is in a leading group of four among seven on 15 Turkish tasks. We suggest steps for the next versions and derive lessons for evaluating language-specific models. Prompts, results and scripts accompany the paper.",
       "abs_url": "http://arxiv.org/abs/2612.28365v1",
       "pdf_url": "https://arxiv.org/pdf/2612.28365v1",
+      "code_url": null
+    },
+    "2612.30538": {
+      "id": "2612.30538",
+      "version": "2612.30538v1",
+      "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
+      "authors": [
+        "Ruitao Feng",
+        "Xudong Hong",
+        "Mayank Jobanputra",
+        "Mattes Warning",
+        "Vera Demberg"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "abstract": "Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-explored tasks of weather forecasting, restaurant recommendations, and sports reporting, a major challenge to the applicability of data-to-text generation methods is typically data sparsity. For many applications, there is extremely little training data in terms of attribute-value inputs and target language outputs available for training a model. Given the sparse data setting, recently developed prompting methods seem most suitable for addressing D2T tasks since they do not require substantial amounts of training data, unlike finetuning approaches. However, prompt-based approaches are also challenging, as a) the design and search of prompts are non-trivial; and b) hallucination problems may occur because of the strong inductive bias of these models. In this paper, we propose a retrieval-augmented modular prompt tuning () method, which constructs prompts that fit the input data closely, thereby bridging the domain gap between the large-scale language model and the structured input data. Experiments show that our method generates texts with few hallucinations and achieves state-of-the-art performance on a dataset for drone handover message generation.",
+      "abs_url": "http://arxiv.org/abs/2612.30538v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30538v1",
+      "code_url": null
+    },
+    "2612.29844": {
+      "id": "2612.29844",
+      "version": "2612.29844v1",
+      "title": "Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction",
+      "authors": [
+        "Dichang Zhang",
+        "Zhen Wei",
+        "Aobo Yang",
+        "Yiren Shen",
+        "Christian Santoni",
+        "Ali Khosronejad",
+        "Pascal Fua",
+        "Dimitris Samaras"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "High-fidelity fluid dynamics simulations are critical for understanding complex physical phenomena but are often prohibitively expensive to compute. Recent progress in deep learning has shown that neural networks can serve as surrogate models for such simulations, yet their accuracy typically relies on large amounts of high-fidelity training data. We propose a self-supervised framework that leverages inexpensive, domain-specific low-fidelity simulations to pretrain neural networks for downstream high-fidelity prediction. Our approach employs masked pretraining on low-fidelity data to learn representations of flow patterns, followed by fine-tuning with only a small number of high-fidelity examples. We evaluate this strategy on benchmarks including two realistic engineering problems: airfoil and wind-farm flows. With eight high-fidelity training instances, pretraining reduces whole-domain density and energy reconstruction errors in the airfoil problem by 35.19% and 35.94%, respectively. In the wind-farm problem, it reduces whole-domain velocity reconstruction error by 13.22% with only one high-fidelity training instance. Furthermore, under the architectures and training settings evaluated here, the mask-pretrained CNN outperforms the pretrained Transformer in full-field reconstruction. This advantage may reflect the benefits of convolutional inductive biases, such as locality and translational equivariance, for modeling fine-scale flow structures.",
+      "abs_url": "http://arxiv.org/abs/2612.29844v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29844v1",
       "code_url": null
     }
   }

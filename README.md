@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **809**
-- Recent 30 days: **46**
+- Total papers in JSON: **811**
+- Recent 30 days: **48**
 - Older than 30 days: **763**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,9 +22,11 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation**|cs.CL, cs.IR, cs.LG|[2612.30538v1](http://arxiv.org/abs/2612.30538v1)|null|
+|**2026-12-18**|**Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction**|cs.LG|[2612.29844v1](http://arxiv.org/abs/2612.29844v1)|null|
 |**2026-12-17**|**An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models**|cs.CL, cs.LG|[2612.28365v1](http://arxiv.org/abs/2612.28365v1)|null|
 |**2026-12-16**|**NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex**|cs.LG, cs.CL|[2612.27110v1](http://arxiv.org/abs/2612.27110v1)|null|
-|**2026-12-15**|**CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory**|cs.AI|[2612.25402v1](http://arxiv.org/abs/2612.25402v1)|null|
+|**2026-12-15**|**CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory**|cs.AI|[2612.25402v2](http://arxiv.org/abs/2612.25402v2)|null|
 |**2026-12-15**|**Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning**|cs.CL|[2612.23864v1](http://arxiv.org/abs/2612.23864v1)|null|
 |**2026-12-14**|**When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**|cs.CL, cs.AI|[2612.22789v1](http://arxiv.org/abs/2612.22789v1)|null|
 |**2026-12-14**|**Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation**|cs.LG, cs.AI, stat.ML|[2612.22753v1](http://arxiv.org/abs/2612.22753v1)|null|
@@ -225,10 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-03**|**Agentic AI with Structured CoT for Enhancing AI's Spatial Intelligence: Visualization and Reasoning of Rotation**|cs.AI|[2610.04188v4](http://arxiv.org/abs/2610.04188v4)|null|
 |**2026-10-02**|**Protecting Sensitive Data in Image Synthesis via PAC-Private Adaptation for Diffusion Models**|cs.LG|[2610.04038v1](http://arxiv.org/abs/2610.04038v1)|null|
 |**2026-10-02**|**Multilingual GSM-Symbolic: What determines capability transfer across languages?**|cs.AI, cs.CL|[2610.03367v2](http://arxiv.org/abs/2610.03367v2)|null|
-|**2026-10-02**|**Geometry Meets Physics: Data-Efficient Pre-Training for Unstructured Neural PDE Solvers**|cs.AI|[2610.03363v3](http://arxiv.org/abs/2610.03363v3)|**[code](https://github.com/tum-pbs/GMP)**|
-|**2026-10-02**|**Predicting Steering Vectors and Adapter Weights for Few-Shot Author-Style Transfer**|cs.CL, cs.AI|[2610.03163v1](http://arxiv.org/abs/2610.03163v1)|null|
 
-README omitted **609** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **611** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
