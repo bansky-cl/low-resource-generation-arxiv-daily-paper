@@ -7,21 +7,22 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **813**
+- Total papers in JSON: **814**
 - Recent 30 days: **50**
-- Older than 30 days: **763**
+- Older than 30 days: **764**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning**|cs.SE, cs.AI, cs.CL, cs.LG|[2612.34530v1](http://arxiv.org/abs/2612.34530v1)|null|
 |**2026-12-19**|**MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis**|cs.AI|[2612.32345v1](http://arxiv.org/abs/2612.32345v1)|null|
 |**2026-12-19**|**Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark**|cs.CV, cs.CL|[2612.32104v1](http://arxiv.org/abs/2612.32104v1)|null|
 |**2026-12-18**|**Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation**|cs.CL, cs.IR, cs.LG|[2612.30538v1](http://arxiv.org/abs/2612.30538v1)|null|
@@ -71,12 +72,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-24**|**Implementation of Machine Translation for the Uzbek Language Based on Transformer Models**|cs.CL|[2611.32359v1](http://arxiv.org/abs/2611.32359v1)|null|
 |**2026-11-23**|**DUET: Dual-MDL Unsupervised Entropy-Trie Segmentation for Low-Resource Languages**|cs.CL|[2611.30273v1](http://arxiv.org/abs/2611.30273v1)|null|
 |**2026-11-23**|**Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning**|cs.LG|[2611.29950v1](http://arxiv.org/abs/2611.29950v1)|null|
-|**2026-11-22**|**Diversity in Unity, Theory in Practice: Hierarchical Multitask Benchmarks for Chinese Minority Languages**|cs.CL|[2611.29635v1](http://arxiv.org/abs/2611.29635v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-22**|**Diversity in Unity, Theory in Practice: Hierarchical Multitask Benchmarks for Chinese Minority Languages**|cs.CL|[2611.29635v1](http://arxiv.org/abs/2611.29635v1)|null|
 |**2026-11-20**|**Model Carving: Training Transformers That Optimize Their Own Topology**|cs.LG, cs.AI|[2611.27962v1](http://arxiv.org/abs/2611.27962v1)|null|
 |**2026-11-20**|**PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks**|cs.CV, cs.AI, cs.CL, cs.LG|[2611.27521v2](http://arxiv.org/abs/2611.27521v2)|**[code](https://github.com/ghesil/pamuk_bench)**|
 |**2026-11-20**|**Breaking the Barrier of Hard Samples: A Data-Centric Approach to Synthetic Data for Medical Tasks**|cs.LG|[2611.27511v1](http://arxiv.org/abs/2611.27511v1)|null|
@@ -226,9 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-04**|**Investigating Model Compression for Neural Machine Translation in the Biomedical Domain**|cs.CL, cs.AI, cs.LG|[2610.07032v1](http://arxiv.org/abs/2610.07032v1)|null|
 |**2026-10-04**|**Image Synthesis as an Intermediate for Controllable Time Series Generation**|cs.AI|[2610.05211v1](http://arxiv.org/abs/2610.05211v1)|null|
 |**2026-10-03**|**Penumbra: Sample-Efficient Adversarial Search for Regulatory Obligations**|cs.AI, cs.CL, cs.CR|[2610.04693v3](http://arxiv.org/abs/2610.04693v3)|null|
-|**2026-10-03**|**Agentic AI with Structured CoT for Enhancing AI's Spatial Intelligence: Visualization and Reasoning of Rotation**|cs.AI|[2610.04188v4](http://arxiv.org/abs/2610.04188v4)|null|
 
-README omitted **613** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **614** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
