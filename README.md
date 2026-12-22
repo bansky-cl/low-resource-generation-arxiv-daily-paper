@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **811**
-- Recent 30 days: **48**
+- Total papers in JSON: **813**
+- Recent 30 days: **50**
 - Older than 30 days: **763**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,6 +22,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-19**|**MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis**|cs.AI|[2612.32345v1](http://arxiv.org/abs/2612.32345v1)|null|
+|**2026-12-19**|**Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark**|cs.CV, cs.CL|[2612.32104v1](http://arxiv.org/abs/2612.32104v1)|null|
 |**2026-12-18**|**Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation**|cs.CL, cs.IR, cs.LG|[2612.30538v1](http://arxiv.org/abs/2612.30538v1)|null|
 |**2026-12-18**|**Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction**|cs.LG|[2612.29844v1](http://arxiv.org/abs/2612.29844v1)|null|
 |**2026-12-17**|**An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models**|cs.CL, cs.LG|[2612.28365v1](http://arxiv.org/abs/2612.28365v1)|null|
@@ -225,10 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-04**|**Image Synthesis as an Intermediate for Controllable Time Series Generation**|cs.AI|[2610.05211v1](http://arxiv.org/abs/2610.05211v1)|null|
 |**2026-10-03**|**Penumbra: Sample-Efficient Adversarial Search for Regulatory Obligations**|cs.AI, cs.CL, cs.CR|[2610.04693v3](http://arxiv.org/abs/2610.04693v3)|null|
 |**2026-10-03**|**Agentic AI with Structured CoT for Enhancing AI's Spatial Intelligence: Visualization and Reasoning of Rotation**|cs.AI|[2610.04188v4](http://arxiv.org/abs/2610.04188v4)|null|
-|**2026-10-02**|**Protecting Sensitive Data in Image Synthesis via PAC-Private Adaptation for Diffusion Models**|cs.LG|[2610.04038v1](http://arxiv.org/abs/2610.04038v1)|null|
-|**2026-10-02**|**Multilingual GSM-Symbolic: What determines capability transfer across languages?**|cs.AI, cs.CL|[2610.03367v2](http://arxiv.org/abs/2610.03367v2)|null|
 
-README omitted **611** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **613** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors

@@ -17564,6 +17564,54 @@
       "abs_url": "http://arxiv.org/abs/2612.29844v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29844v1",
       "code_url": null
+    },
+    "2612.32104": {
+      "id": "2612.32104",
+      "version": "2612.32104v1",
+      "title": "Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark",
+      "authors": [
+        "Ngoc Trinh Pham",
+        "Trung Kien Pham",
+        "The Quan Nguyen",
+        "Vu Do Dang",
+        "Vu Minh Duy Nguyen",
+        "Thanh Trung Nguyen",
+        "Dac Thai Nguyen",
+        "Trung Thanh Nguyen",
+        "Phi Le Nguyen"
+      ],
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "abstract": "Medical report generation has advanced rapidly with Vision-Language Models (VLMs), yet progress remains constrained by the scarcity of high-quality paired medical image-report data, particularly for low-resource languages. Existing datasets are largely modality-specific, covering X-ray, CT, or MRI individually rather than jointly, while PET/CT remains underrepresented. Many are also assembled from figure screenshots rather than native DICOM studies from routine clinical practice, limiting their clinical fidelity. To address these limitations, we introduce ViMed-Rad, a large-scale multimodal radiology dataset jointly covering four imaging modalities: X-ray, CT, MRI, and PET/CT. ViMed-Rad comprises 93,781 clinical studies paired with Vietnamese reports authored by radiologists, including 62,148 X-ray, 13,247 CT, 12,010 MRI, and 6,376 whole-body PET/CT studies. All studies are native DICOM acquisitions exported from hospital PACS archives, retaining acquisition metadata and spanning diverse anatomical regions and imaging protocols. Building on ViMed-Rad, we establish ViMed-Bench, a unified benchmark coupling clinical report generation and report-grounded VQA with a framework integrating modality-specific visual representations into a shared language generation space, so a single model serves all four modalities. Benchmarking existing medical VLMs reveals substantial performance gaps across imaging types, particularly for underrepresented modalities, and consistent degradation when reports are generated in Vietnamese. Experiments show the proposed framework accommodates heterogeneous planar, volumetric, and functional-anatomical imaging within one model, outperforming baselines across all four modalities while retaining most of the accuracy of modality-specific counterparts, providing a scalable foundation for multi-modality medical VLMs.",
+      "abs_url": "http://arxiv.org/abs/2612.32104v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32104v1",
+      "code_url": null
+    },
+    "2612.32345": {
+      "id": "2612.32345",
+      "version": "2612.32345v1",
+      "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+      "authors": [
+        "Rui Zhang",
+        "Chengzhe Feng",
+        "Jiaqi Cui",
+        "Chengjun Dai",
+        "Junshao Zhang",
+        "Hong Zhu"
+      ],
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI for AI (AI4AI) enables AI systems to participate directly in building and improving AI itself, with algorithm synthesis emerging as a prominent application where large language model (LLM) agents write, test, and iteratively evolve executable algorithms. Yet existing frameworks remain highly sample-inefficient, generally lacking explicit task planning and candidate assessment prior to implementation as well as effective mechanisms for self-improvement during search. We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement (RSI) in algorithm synthesis. MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop. To support self-improvement during search, Branch-Global Memory (BGM) distills past expansions into compact local and global experience while maintaining a calibrated review rubric, progressively refining both proposal generation and assessment. Evaluations across mathematical discovery, combinatorial optimization, and machine learning demonstrate promising results with strong sample efficiency.",
+      "abs_url": "http://arxiv.org/abs/2612.32345v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32345v1",
+      "code_url": null
     }
   }
 }
