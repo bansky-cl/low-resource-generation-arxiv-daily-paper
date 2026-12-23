@@ -17637,6 +17637,61 @@
       "abs_url": "http://arxiv.org/abs/2612.34530v1",
       "pdf_url": "https://arxiv.org/pdf/2612.34530v1",
       "code_url": null
+    },
+    "2612.37620": {
+      "id": "2612.37620",
+      "version": "2612.37620v1",
+      "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
+      "authors": [
+        "Duong Minh Le",
+        "Wei Xu",
+        "Alan Ritter"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indicate how informative an instance is for learning. We therefore propose selecting translated data by jointly considering data quality and example difficulty. We study this approach in extraction tasks, where predictions are made over words or phrases and must be precisely grounded in the input text. Such tasks pose a particular challenge for translation: label annotations may become invalid after translation even when sentence-level translation quality is high. We find that standard machine translation metrics fail to capture such errors, motivating the use of label transfer accuracy, which we assess using an LLM-as-a-judge. We evaluate our selection strategies by fine-tuning an LLM on English extraction tasks and their translations into 20 languages. Our results show that selection based on quality alone generally outperforms random selection, while additionally prioritizing high-quality instances within a target difficulty range yields further improvements on 8 evaluation datasets. Finally, fine-tuning on translated data remains beneficial even for LLMs with strong multilingual capabilities, outperforming few-shot prompting on 6 of 8 datasets.",
+      "abs_url": "http://arxiv.org/abs/2612.37620v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37620v1",
+      "code_url": null
+    },
+    "2612.35812": {
+      "id": "2612.35812",
+      "version": "2612.35812v1",
+      "title": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages",
+      "authors": [
+        "Sukannya Purkayastha",
+        "Goran Glavaŝ"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Multilingual LLMs have expanded the reach of useful language technology to hundreds of languages but their effectiveness remains largely defined by the availability of language- and task-specific training data. Addressing training data disparities, a body of recent work utilizes frontier multilingual LLMs (\\textit{teachers}) as generators of synthetic data for language- and task-specific fine-tuning of smaller models (\\textit{students}). However, existing investigations remain limited to high-resource target languages and sequence-level tasks. In this work, we fill these gaps and more: we introduce novel strategies for multilingual synthetic data generation, combining (i) diversity-based instance selection with (ii) translation-based cross-lingual transfer. We demonstrate the effectiveness of these strategies on a broad test suite covering (a) both sequence- and token-classification, (b) autoregressive and bidirectional student models, and (c) 17 typologically diverse languages, including truly low-resource ones. Our diversity-based selection boosts students' sequence classification performance by up to 15.9 pp for the least-resourced languages, nearly matching their respective performance with gold training data; machine-translating diversified English instances into target languages brings additional substantial gains (upto 5 pp), with the combined pipeline nearly matching performance with the gold training data. Finally, we show that while few-shot synthesis (i.e., providing in-context exemplars during generation) improves in-domain performance, it dramatically deteriorates out-of-domain generalization (up to 17 pp) of zero-shot synthesis (i.e., generation based on task description alone).",
+      "abs_url": "http://arxiv.org/abs/2612.35812v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35812v1",
+      "code_url": null
+    },
+    "2612.35952": {
+      "id": "2612.35952",
+      "version": "2612.35952v1",
+      "title": "Geometric Deep Learning for Molecular Modelling and Design",
+      "authors": [
+        "Chaitanya K. Joshi"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
+      "abs_url": "http://arxiv.org/abs/2612.35952v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35952v1",
+      "code_url": null
     }
   }
 }

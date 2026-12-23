@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **814**
-- Recent 30 days: **50**
+- Total papers in JSON: **817**
+- Recent 30 days: **53**
 - Older than 30 days: **764**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,6 +22,9 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Quality- and Difficulty-Aware Data Selection for Multilingual Extraction**|cs.CL|[2612.37620v1](http://arxiv.org/abs/2612.37620v1)|null|
+|**2026-12-21**|**Geometric Deep Learning for Molecular Modelling and Design**|cs.LG, cs.AI|[2612.35952v1](http://arxiv.org/abs/2612.35952v1)|null|
+|**2026-12-21**|**Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages**|cs.CL|[2612.35812v1](http://arxiv.org/abs/2612.35812v1)|null|
 |**2026-12-21**|**Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning**|cs.SE, cs.AI, cs.CL, cs.LG|[2612.34530v1](http://arxiv.org/abs/2612.34530v1)|null|
 |**2026-12-19**|**MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis**|cs.AI|[2612.32345v1](http://arxiv.org/abs/2612.32345v1)|null|
 |**2026-12-19**|**Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark**|cs.CV, cs.CL|[2612.32104v1](http://arxiv.org/abs/2612.32104v1)|null|
@@ -224,11 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-05**|**HyperNSDE: Personalized Neural SDEs for Joint Static-Longitudinal Clinical Data Generation**|stat.ML, cs.LG, stat.AP, stat.ME|[2610.07383v1](http://arxiv.org/abs/2610.07383v1)|null|
 |**2026-10-05**|**Xaurora: Generative Weather Forecasting with Denoising Stochastic Interpolants from a Foundation Model Prior**|cs.LG, physics.ao-ph|[2610.06509v1](http://arxiv.org/abs/2610.06509v1)|null|
 |**2026-10-05**|**Constraint-Aware Conversational Job Recommendation in Code-Mixed Low-Resource Settings**|cs.IR|[2610.05787v1](http://arxiv.org/abs/2610.05787v1)|**[code](https://huggingface.co/datasets/Armans33115/JobCCC-Conversational-Job-Recommendation-Bangladesh)**|
-|**2026-10-04**|**Investigating Model Compression for Neural Machine Translation in the Biomedical Domain**|cs.CL, cs.AI, cs.LG|[2610.07032v1](http://arxiv.org/abs/2610.07032v1)|null|
-|**2026-10-04**|**Image Synthesis as an Intermediate for Controllable Time Series Generation**|cs.AI|[2610.05211v1](http://arxiv.org/abs/2610.05211v1)|null|
-|**2026-10-03**|**Penumbra: Sample-Efficient Adversarial Search for Regulatory Obligations**|cs.AI, cs.CL, cs.CR|[2610.04693v3](http://arxiv.org/abs/2610.04693v3)|null|
 
-README omitted **614** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **617** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
