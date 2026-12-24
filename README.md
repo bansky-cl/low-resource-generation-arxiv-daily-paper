@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **817**
-- Recent 30 days: **51**
+- Total papers in JSON: **821**
+- Recent 30 days: **55**
 - Older than 30 days: **766**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,9 +22,13 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data**|cs.CL|[2612.39538v1](http://arxiv.org/abs/2612.39538v1)|null|
+|**2026-12-23**|**Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition**|cs.CL, cs.AI|[2612.39523v1](http://arxiv.org/abs/2612.39523v1)|null|
+|**2026-12-23**|**Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG**|cs.IR, cs.AI, cs.LG|[2612.39079v1](http://arxiv.org/abs/2612.39079v1)|null|
+|**2026-12-23**|**GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets**|cs.CE, cs.AI|[2612.38170v1](http://arxiv.org/abs/2612.38170v1)|null|
 |**2026-12-22**|**Quality- and Difficulty-Aware Data Selection for Multilingual Extraction**|cs.CL|[2612.37620v1](http://arxiv.org/abs/2612.37620v1)|null|
 |**2026-12-21**|**Geometric Deep Learning for Molecular Modelling and Design**|cs.LG, cs.AI|[2612.35952v1](http://arxiv.org/abs/2612.35952v1)|null|
-|**2026-12-21**|**Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages**|cs.CL|[2612.35812v1](http://arxiv.org/abs/2612.35812v1)|null|
+|**2026-12-21**|**Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages**|cs.CL|[2612.35812v2](http://arxiv.org/abs/2612.35812v2)|null|
 |**2026-12-21**|**Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning**|cs.SE, cs.AI, cs.CL, cs.LG|[2612.34530v1](http://arxiv.org/abs/2612.34530v1)|null|
 |**2026-12-19**|**MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis**|cs.AI|[2612.32345v1](http://arxiv.org/abs/2612.32345v1)|null|
 |**2026-12-19**|**Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark**|cs.CV, cs.CL|[2612.32104v1](http://arxiv.org/abs/2612.32104v1)|null|
@@ -223,12 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-06**|**Multi-Objective Aligned Small Language Model Framework for SUD Patient Dialogue Generation**|cs.CL, cs.AI|[2610.09209v1](http://arxiv.org/abs/2610.09209v1)|null|
 |**2026-10-06**|**Language Unalignability: Why Some Concepts Resist Cross-Cultural Benchmark Evaluation**|cs.CL|[2610.08303v1](http://arxiv.org/abs/2610.08303v1)|null|
 |**2026-10-06**|**VOMMI: Collecting and Leveraging Portable Demonstrations for Mobile Manipulation**|cs.RO, cs.AI|[2610.08220v2](http://arxiv.org/abs/2610.08220v2)|null|
-|**2026-10-06**|**Improving Synthetic Data Generation for Argument Mining via Adversarial Reinforcement Learning**|cs.LG, cs.CL|[2610.07699v1](http://arxiv.org/abs/2610.07699v1)|null|
-|**2026-10-05**|**HyperNSDE: Personalized Neural SDEs for Joint Static-Longitudinal Clinical Data Generation**|stat.ML, cs.LG, stat.AP, stat.ME|[2610.07383v1](http://arxiv.org/abs/2610.07383v1)|null|
-|**2026-10-05**|**Xaurora: Generative Weather Forecasting with Denoising Stochastic Interpolants from a Foundation Model Prior**|cs.LG, physics.ao-ph|[2610.06509v1](http://arxiv.org/abs/2610.06509v1)|null|
-|**2026-10-05**|**Constraint-Aware Conversational Job Recommendation in Code-Mixed Low-Resource Settings**|cs.IR|[2610.05787v1](http://arxiv.org/abs/2610.05787v1)|**[code](https://huggingface.co/datasets/Armans33115/JobCCC-Conversational-Job-Recommendation-Bangladesh)**|
 
-README omitted **617** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **621** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors

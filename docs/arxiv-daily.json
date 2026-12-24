@@ -17659,20 +17659,20 @@
     },
     "2612.35812": {
       "id": "2612.35812",
-      "version": "2612.35812v1",
+      "version": "2612.35812v2",
       "title": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages",
       "authors": [
         "Sukannya Purkayastha",
-        "Goran Glavaŝ"
+        "Goran Glavaš"
       ],
       "published": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "categories": [
         "cs.CL"
       ],
-      "abstract": "Multilingual LLMs have expanded the reach of useful language technology to hundreds of languages but their effectiveness remains largely defined by the availability of language- and task-specific training data. Addressing training data disparities, a body of recent work utilizes frontier multilingual LLMs (\\textit{teachers}) as generators of synthetic data for language- and task-specific fine-tuning of smaller models (\\textit{students}). However, existing investigations remain limited to high-resource target languages and sequence-level tasks. In this work, we fill these gaps and more: we introduce novel strategies for multilingual synthetic data generation, combining (i) diversity-based instance selection with (ii) translation-based cross-lingual transfer. We demonstrate the effectiveness of these strategies on a broad test suite covering (a) both sequence- and token-classification, (b) autoregressive and bidirectional student models, and (c) 17 typologically diverse languages, including truly low-resource ones. Our diversity-based selection boosts students' sequence classification performance by up to 15.9 pp for the least-resourced languages, nearly matching their respective performance with gold training data; machine-translating diversified English instances into target languages brings additional substantial gains (upto 5 pp), with the combined pipeline nearly matching performance with the gold training data. Finally, we show that while few-shot synthesis (i.e., providing in-context exemplars during generation) improves in-domain performance, it dramatically deteriorates out-of-domain generalization (up to 17 pp) of zero-shot synthesis (i.e., generation based on task description alone).",
-      "abs_url": "http://arxiv.org/abs/2612.35812v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35812v1",
+      "abstract": "Multilingual LLMs have expanded the reach of useful language technology to hundreds of languages but their effectiveness remains largely defined by the availability of language- and task-specific training data. Addressing training data disparities, a body of recent work utilizes frontier multilingual LLMs (teachers) as generators of synthetic data for language- and task-specific fine-tuning of smaller models (students). However, existing investigations remain limited to high-resource target languages and sequence-level tasks. In this work, we fill these gaps and more: we introduce novel strategies for multilingual synthetic data generation, combining (i) diversity-based instance selection with (ii) translation-based cross-lingual transfer. We demonstrate the effectiveness of these strategies on a broad test suite covering (a) both sequence- and token-classification, (b) autoregressive and bidirectional student models, and (c) 17 typologically diverse languages, including truly low-resource ones. Our diversity-based selection boosts students' sequence classification performance by up to 15.9 pp for the least-resourced languages, nearly matching their respective performance with gold training data; machine-translating diversified English instances into target languages brings additional substantial gains (upto 5 pp), with the combined pipeline nearly matching performance with the gold training data. Finally, we show that while few-shot synthesis (i.e., providing in-context exemplars during generation) improves in-domain performance, it dramatically deteriorates out-of-domain generalization (up to 17 pp) of zero-shot synthesis (i.e., generation based on task description alone).",
+      "abs_url": "http://arxiv.org/abs/2612.35812v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.35812v2",
       "code_url": null
     },
     "2612.35952": {
@@ -17691,6 +17691,89 @@
       "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
       "abs_url": "http://arxiv.org/abs/2612.35952v1",
       "pdf_url": "https://arxiv.org/pdf/2612.35952v1",
+      "code_url": null
+    },
+    "2612.39523": {
+      "id": "2612.39523",
+      "version": "2612.39523v1",
+      "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+      "authors": [
+        "Jorge Saldivar",
+        "Marvin Aguero",
+        "Luca Cernuzzi"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Advances in multilingual language models have considerably expanded the range of languages and tasks addressed by natural language processing (NLP) technologies. However, the unequal representation of languages in NLP research and AI development continues to limit the extent to which these advances benefit low-resource languages. This paper presents a comprehensive empirical assessment of contemporary AI technologies for Guarani, an indigenous, low-resource language in NLP. Through four independent experimental studies, we examine the capabilities of modern LLMs across distinct language-processing tasks: i) text tokenization; ii) language generation and translation; iii) mathematical reasoning; and iv) automatic speech recognition (ASR). Our results show that larger vocabularies and language-specific specialization do not necessarily ensure more efficient tokenization, while translation fidelity and linguistic validity do not consistently align. The mathematical reasoning experiments reveal substantial performance disparities between Guarani and Spanish, despite identical mathematical content. In ASR, a large-scale multilingual system substantially outperforms a model specifically fine-tuned for Guarani. Collectively, the findings provide a broad empirical overview of the current state of AI support for Guarani, identify persistent technological and evaluation challenges, and inform future research and development of Guarani language technologies.",
+      "abs_url": "http://arxiv.org/abs/2612.39523v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39523v1",
+      "code_url": null
+    },
+    "2612.39079": {
+      "id": "2612.39079",
+      "version": "2612.39079v1",
+      "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+      "authors": [
+        "Tendai Mukande",
+        "Blessed Ziyambe",
+        "Ruvimbo Maud Munetsi",
+        "Noel O'Connor"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.",
+      "abs_url": "http://arxiv.org/abs/2612.39079v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39079v1",
+      "code_url": null
+    },
+    "2612.39538": {
+      "id": "2612.39538",
+      "version": "2612.39538v1",
+      "title": "Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data",
+      "authors": [
+        "Junhong Liang",
+        "Bochuan Li"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Esperanto was designed as a neutral second language, and translation into it makes a text available to readers of many first languages on equal terms. Machine translation resources for Esperanto, however, pair it with European languages, and no public benchmark pairs it with Classical Chinese, a language that leaves implicit much of what Esperanto grammar must mark. We introduce Majstroj, a benchmark of 6,194 parallel sentence groups from four foundational works of early Chinese philosophy, the Mozi, Zhuangzi, Mengzi and Xunzi, with published Esperanto translations by Teruhiro Sasaki, used with permission. On held-out chapters we compare zero-shot translation, pivot languages, preceding context, few-shot prompting and fine-tuning. Examples retrieved by their similarity to the source help every model far more than random examples, pivots or context, and the best retrieval setting outperforms every zero-shot system. Fine-tuning on the full training pool raises chrF++ above retrieval for all five language models tested. Quality also varies with the kind of writing: technical passages are hardest, and where the source omits a subject, systems agree with the translator's choice in only about a quarter of the passages. Restoring the omitted subjects before translation does not help.",
+      "abs_url": "http://arxiv.org/abs/2612.39538v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39538v1",
+      "code_url": null
+    },
+    "2612.38170": {
+      "id": "2612.38170",
+      "version": "2612.38170v1",
+      "title": "GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets",
+      "authors": [
+        "Ya-Ting Zhou",
+        "Yongsheng Zhou",
+        "Bing Han",
+        "Ming Jin",
+        "Fei Ma",
+        "Fan Zhang"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "cs.CE",
+        "cs.AI"
+      ],
+      "abstract": "Efficient surface current prediction for three?dimensional (3-D) perfect electric conductor (PEC) targets provides a physical basis for rapid electromagnetic scattering analysis in radar applications. Existing prediction methods use joint nonlinear networks to map inputs to surface current density but overlook the conditional complex linearity between incident excitation and surface current implied by the electric field integral equation at fixed geometry and frequency, remaining sensitive to incident-condition coverage in training data. More?over, surface current prediction must account for both nonlocal electromagnetic coupling and local current variations: dense global interactions are costly, whereas local propagation alone cannot capture long-range coupling. To address these issues, we propose a Geometry-Conditioned Complex-Linear Neural Operator (GeoCLNO). First, a geometry-conditioned response operator learning method based on the conditional complex-linear structure of the electric field integral equation is proposed. It separates the generation of geometry- and frequency-dependent response operator parameters from excitation-driven complex-linear propagation, reducing dependence on dense incident-condition sampling during training. Second, a geometry-conditioned complex?linear spatial operator sequentially applies global low-rank propagation and local neighborhood difference-based correction to capture nonlocal electromagnetic coupling and local current variations, respectively, while controlling spatial interaction costs and preserving complex linearity. In few-shot incident-angle experiments with 120 training samples, the proposed method achieves an average relative L2 error of 3.898% for surface current density across two sampling strategies, with an average error reduction of 73.5% relative to Linear Attention Neural Operator (LinearNO).",
+      "abs_url": "http://arxiv.org/abs/2612.38170v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38170v1",
       "code_url": null
     }
   }
