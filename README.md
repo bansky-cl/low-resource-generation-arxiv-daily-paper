@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **821**
-- Recent 30 days: **55**
-- Older than 30 days: **766**
+- Recent 30 days: **54**
+- Older than 30 days: **767**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -76,12 +76,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-25**|**The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?**|cs.CL|[2611.34823v1](http://arxiv.org/abs/2611.34823v1)|null|
 |**2026-11-25**|**InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories**|cs.AI, cs.LG|[2611.33788v1](http://arxiv.org/abs/2611.33788v1)|null|
 |**2026-11-25**|**NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment**|cs.CL|[2611.33726v1](http://arxiv.org/abs/2611.33726v1)|null|
-|**2026-11-24**|**Implementation of Machine Translation for the Uzbek Language Based on Transformer Models**|cs.CL|[2611.32359v1](http://arxiv.org/abs/2611.32359v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-24**|**Implementation of Machine Translation for the Uzbek Language Based on Transformer Models**|cs.CL|[2611.32359v1](http://arxiv.org/abs/2611.32359v1)|null|
 |**2026-11-23**|**DUET: Dual-MDL Unsupervised Entropy-Trie Segmentation for Low-Resource Languages**|cs.CL|[2611.30273v1](http://arxiv.org/abs/2611.30273v1)|null|
 |**2026-11-23**|**Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning**|cs.LG|[2611.29950v1](http://arxiv.org/abs/2611.29950v1)|null|
 |**2026-11-22**|**Diversity in Unity, Theory in Practice: Hierarchical Multitask Benchmarks for Chinese Minority Languages**|cs.CL|[2611.29635v1](http://arxiv.org/abs/2611.29635v1)|null|
