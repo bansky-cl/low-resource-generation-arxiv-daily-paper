@@ -16396,7 +16396,7 @@
     },
     "2611.27421": {
       "id": "2611.27421",
-      "version": "2611.27421v1",
+      "version": "2611.27421v2",
       "title": "ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification",
       "authors": [
         "Huy Trieu",
@@ -16406,14 +16406,14 @@
         "Tung Le"
       ],
       "published": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-12-24",
       "categories": [
         "cs.CL",
         "cs.LG"
       ],
       "abstract": "Multimodal fact verification faces a fundamental accessibility bottleneck: while large proprietary models exhibit cross-lingual robustness, small vision-language models suffer a severe, disproportionate accuracy collapse on low-resource languages. Closing this gap traditionally requires prohibitive scale or extensive language-specific fine-tuning. In this work, we propose Offset Recovery via Bilingual Inference-time Technique (ORBIT), an algorithmic intervention that mitigates this collapse at inference time. ORBIT estimates span-specific offset vectors from parallel claim-evidence instances and applies them to claim and evidence representations, targeting the cross-lingual degradation induced by low-resource evidence. Experiments across 81 configurations reveal that ORBIT substantially recovers both accuracy and F1-score in low-resource settings, exposes calibration offset norms as a diagnostic proxy, and outperforms translation-based and steering baselines.",
-      "abs_url": "http://arxiv.org/abs/2611.27421v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.27421v1",
+      "abs_url": "http://arxiv.org/abs/2611.27421v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.27421v2",
       "code_url": null
     },
     "2611.27962": {
@@ -17774,6 +17774,93 @@
       "abstract": "Efficient surface current prediction for three?dimensional (3-D) perfect electric conductor (PEC) targets provides a physical basis for rapid electromagnetic scattering analysis in radar applications. Existing prediction methods use joint nonlinear networks to map inputs to surface current density but overlook the conditional complex linearity between incident excitation and surface current implied by the electric field integral equation at fixed geometry and frequency, remaining sensitive to incident-condition coverage in training data. More?over, surface current prediction must account for both nonlocal electromagnetic coupling and local current variations: dense global interactions are costly, whereas local propagation alone cannot capture long-range coupling. To address these issues, we propose a Geometry-Conditioned Complex-Linear Neural Operator (GeoCLNO). First, a geometry-conditioned response operator learning method based on the conditional complex-linear structure of the electric field integral equation is proposed. It separates the generation of geometry- and frequency-dependent response operator parameters from excitation-driven complex-linear propagation, reducing dependence on dense incident-condition sampling during training. Second, a geometry-conditioned complex?linear spatial operator sequentially applies global low-rank propagation and local neighborhood difference-based correction to capture nonlocal electromagnetic coupling and local current variations, respectively, while controlling spatial interaction costs and preserving complex linearity. In few-shot incident-angle experiments with 120 training samples, the proposed method achieves an average relative L2 error of 3.898% for surface current density across two sampling strategies, with an average error reduction of 73.5% relative to Linear Attention Neural Operator (LinearNO).",
       "abs_url": "http://arxiv.org/abs/2612.38170v1",
       "pdf_url": "https://arxiv.org/pdf/2612.38170v1",
+      "code_url": null
+    },
+    "2612.40611": {
+      "id": "2612.40611",
+      "version": "2612.40611v1",
+      "title": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+      "authors": [
+        "Jinpeng Li",
+        "Wei-Qiang Zhang"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "eess.AS",
+        "cs.CL"
+      ],
+      "abstract": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions. This study presents a novel framework leveraging Whisper---a state-of-the-art multilingual speech recognition model---for comprehensive AD detection through dual acoustic-linguistic analysis and systematic transfer learning optimization. To overcome Whisper's contextual fragmentation in segmented speech processing, we develop a Full-Transcript Prompting (FTP) strategy that establishes cross-segment contextual coherence using complete dialogue transcripts as semantic anchors. The framework introduces three key innovations: 1) Dual-mode feature extraction combining Whisper's acoustic embeddings with linguistically informed text analysis, 2) Architecture-preserving transfer learning that fully utilizes Whisper's pretrained parameters without structural modification, and 3) Multilingual extension through joint training and enhanced fine-tuning strategies. Our approach achieves relative performance improvements of 1.8%-11% across multiple parameter configurations, yielding benchmark results of 85.92\\% accuracy and 86.11% F1-score on the ADReSSo dataset. On the low-resource ADReSS-M dataset, the aggregated vote result is treated as the primary metric and achieves 60.87% accuracy, while the best-seed result reaches 67.39% accuracy.",
+      "abs_url": "http://arxiv.org/abs/2612.40611v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40611v1",
+      "code_url": null
+    },
+    "2612.39824": {
+      "id": "2612.39824",
+      "version": "2612.39824v1",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "authors": [
+        "Yen-Che Hsiao",
+        "Abhishek Dutta"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
+      "abs_url": "http://arxiv.org/abs/2612.39824v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39824v1",
+      "code_url": null
+    },
+    "2612.40984": {
+      "id": "2612.40984",
+      "version": "2612.40984v1",
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "authors": [
+        "Hongyi Fu",
+        "Bin Wen",
+        "Kai Cheng",
+        "Haonan Fan",
+        "Changyi Liu",
+        "Zeyu Wang",
+        "Xuanyu Zheng"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
+      "abs_url": "http://arxiv.org/abs/2612.40984v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40984v1",
+      "code_url": null
+    },
+    "2612.40836": {
+      "id": "2612.40836",
+      "version": "2612.40836v1",
+      "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+      "authors": [
+        "Lia Draetta",
+        "Michael Oliverio",
+        "Virginia Ramón-Ferrer",
+        "Pier Felice Balestrucci",
+        "Flaviana Corallo",
+        "Carlos Badenes-Olmedo",
+        "Alessandro Mazzei",
+        "Marco Antonio Stranisci",
+        "Rossana Damiano"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare entities, frequently known as long-tail entities. In this work, we present the first systematic study of long-tail entities in Data-to-Text generation. We introduce TailNLG, a new multilingual benchmark in English, Italian, and Spanish, built from Wikidata and covering entities with varying levels of popularity. We evaluated three different families of large language models in zero-shot and few-shot settings and compared their performance on rare versus common entities. Our results show that large language models (LLMs) tend to produce lower-quality verbalizations for data units containing long-tail entities, highlighting the need for benchmarks that cover entities across a diverse range of popularity levels.",
+      "abs_url": "http://arxiv.org/abs/2612.40836v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40836v1",
       "code_url": null
     }
   }
