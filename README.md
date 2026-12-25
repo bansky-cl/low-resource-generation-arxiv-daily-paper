@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **825**
-- Recent 30 days: **58**
-- Older than 30 days: **767**
+- Recent 30 days: **54**
+- Older than 30 days: **771**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -76,15 +76,15 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-27**|**Lost in Translation, Found in Other Benchmarks: Cross-Task Transfer for Natural Language Inference**|cs.CL|[2611.37176v1](http://arxiv.org/abs/2611.37176v1)|null|
 |**2026-11-27**|**The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning**|cs.AI, cs.CL, cs.CR, cs.LG|[2611.37140v1](http://arxiv.org/abs/2611.37140v1)|null|
 |**2026-11-26**|**TabletVLM: End-to-End Cuneiform Tablet Transcription with a Spatially Grounded Vision Language Model**|cs.CV, cs.CL|[2611.35339v1](http://arxiv.org/abs/2611.35339v1)|null|
-|**2026-11-25**|**Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages**|cs.CL, cs.AI|[2611.35264v1](http://arxiv.org/abs/2611.35264v1)|null|
-|**2026-11-25**|**The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?**|cs.CL|[2611.34823v1](http://arxiv.org/abs/2611.34823v1)|null|
-|**2026-11-25**|**InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories**|cs.AI, cs.LG|[2611.33788v1](http://arxiv.org/abs/2611.33788v1)|null|
-|**2026-11-25**|**NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment**|cs.CL|[2611.33726v1](http://arxiv.org/abs/2611.33726v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-25**|**Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages**|cs.CL, cs.AI|[2611.35264v1](http://arxiv.org/abs/2611.35264v1)|null|
+|**2026-11-25**|**The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?**|cs.CL|[2611.34823v1](http://arxiv.org/abs/2611.34823v1)|null|
+|**2026-11-25**|**InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories**|cs.AI, cs.LG|[2611.33788v1](http://arxiv.org/abs/2611.33788v1)|null|
+|**2026-11-25**|**NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment**|cs.CL|[2611.33726v1](http://arxiv.org/abs/2611.33726v1)|null|
 |**2026-11-24**|**Implementation of Machine Translation for the Uzbek Language Based on Transformer Models**|cs.CL|[2611.32359v1](http://arxiv.org/abs/2611.32359v1)|null|
 |**2026-11-23**|**DUET: Dual-MDL Unsupervised Entropy-Trie Segmentation for Low-Resource Languages**|cs.CL|[2611.30273v1](http://arxiv.org/abs/2611.30273v1)|null|
 |**2026-11-23**|**Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning**|cs.LG|[2611.29950v1](http://arxiv.org/abs/2611.29950v1)|null|
