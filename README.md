@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **825**
-- Recent 30 days: **50**
+- Total papers in JSON: **828**
+- Recent 30 days: **53**
 - Older than 30 days: **775**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,6 +22,9 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Generative Multi-Objective Inverse Design of Thin-Walled Structures**|cs.LG, cs.CE|[2612.44093v1](http://arxiv.org/abs/2612.44093v1)|null|
+|**2026-12-27**|**Theory-Guided Encoding with Large Language Models for Fake Review Detection**|cs.CL|[2612.43753v1](http://arxiv.org/abs/2612.43753v1)|null|
+|**2026-12-25**|**Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer**|cs.LG, cs.MA, physics.soc-ph|[2612.42244v1](http://arxiv.org/abs/2612.42244v1)|null|
 |**2026-12-24**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|cs.AI, cs.CL|[2612.40984v1](http://arxiv.org/abs/2612.40984v1)|null|
 |**2026-12-24**|**TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities**|cs.CL, cs.AI|[2612.40836v1](http://arxiv.org/abs/2612.40836v1)|null|
 |**2026-12-24**|**Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting**|eess.AS, cs.CL|[2612.40611v1](http://arxiv.org/abs/2612.40611v1)|null|
@@ -40,14 +43,14 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-12-18**|**Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction**|cs.LG|[2612.29844v1](http://arxiv.org/abs/2612.29844v1)|null|
 |**2026-12-17**|**An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models**|cs.CL, cs.LG|[2612.28365v1](http://arxiv.org/abs/2612.28365v1)|null|
 |**2026-12-16**|**NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex**|cs.LG, cs.CL|[2612.27110v1](http://arxiv.org/abs/2612.27110v1)|null|
-|**2026-12-15**|**CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory**|cs.AI|[2612.25402v2](http://arxiv.org/abs/2612.25402v2)|null|
+|**2026-12-15**|**CLAREX: Collaborative persian Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory**|cs.AI|[2612.25402v3](http://arxiv.org/abs/2612.25402v3)|null|
 |**2026-12-15**|**Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning**|cs.CL|[2612.23864v1](http://arxiv.org/abs/2612.23864v1)|null|
 |**2026-12-14**|**When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**|cs.CL, cs.AI|[2612.22789v1](http://arxiv.org/abs/2612.22789v1)|null|
 |**2026-12-14**|**Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation**|cs.LG, cs.AI, stat.ML|[2612.22753v1](http://arxiv.org/abs/2612.22753v1)|null|
 |**2026-12-14**|**LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages**|cs.CL|[2612.22722v1](http://arxiv.org/abs/2612.22722v1)|null|
 |**2026-12-14**|**Beyond Concatenation: Cross-Modal Attention with Gated Fusion and Transformer Encoders for Urdu Multimodal Hate Speech Detection**|cs.AI, cs.CL|[2612.21877v1](http://arxiv.org/abs/2612.21877v1)|null|
 |**2026-12-12**|**Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation**|cs.CL|[2612.20129v1](http://arxiv.org/abs/2612.20129v1)|null|
-|**2026-12-12**|**Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models**|cs.CL, cs.AI|[2612.19690v1](http://arxiv.org/abs/2612.19690v1)|null|
+|**2026-12-12**|**Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models**|cs.CL, cs.AI|[2612.19690v2](http://arxiv.org/abs/2612.19690v2)|null|
 |**2026-12-11**|**A diffusion model based on quantum-channel corruption: Application to oral cancer images**|quant-ph, cs.AI, cs.LG|[2612.18757v1](http://arxiv.org/abs/2612.18757v1)|null|
 |**2026-12-11**|**Kernel Dispersing Diffusion Sampling**|stat.ML, cs.LG|[2612.18414v1](http://arxiv.org/abs/2612.18414v1)|null|
 |**2026-12-11**|**A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis**|cs.LG|[2612.18241v1](http://arxiv.org/abs/2612.18241v1)|null|
@@ -224,11 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-08**|**Local Prototype Reconstruction for Text-Compatible Speech-to-LLM Bridge Pretraining**|cs.CL, cs.SD|[2610.11159v1](http://arxiv.org/abs/2610.11159v1)|null|
 |**2026-10-07**|**Large Language Models for Machine Translation Quality Annotation: Humans and Models Are Both Challenged**|cs.CL|[2610.10918v1](http://arxiv.org/abs/2610.10918v1)|null|
 |**2026-10-07**|**Document-Level Text Simplification in Estonian Using Large Language Models**|cs.CL|[2610.10378v1](http://arxiv.org/abs/2610.10378v1)|null|
-|**2026-10-07**|**From Prompts to Trees: Effective LLM-Guided Tree Generation for Few-Shot Tabular Classification**|cs.LG, cs.AI, cs.CL|[2610.10227v1](http://arxiv.org/abs/2610.10227v1)|null|
-|**2026-10-07**|**Quantum anomaly detection in real scarce data**|quant-ph, cs.LG|[2610.09635v1](http://arxiv.org/abs/2610.09635v1)|null|
-|**2026-10-07**|**Which Language Should a Skeleton Speak? Language Choices in Multilingual Reasoning**|cs.CL, cs.AI|[2610.09607v1](http://arxiv.org/abs/2610.09607v1)|**[code](https://github.com/lhsstn/LASEF)**|
 
-README omitted **625** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **628** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
