@@ -7,25 +7,27 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
-- Total papers in JSON: **828**
-- Recent 30 days: **53**
-- Older than 30 days: **775**
+- Total papers in JSON: **830**
+- Recent 30 days: **54**
+- Older than 30 days: **776**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Generalization through Bayesian Prediction in Diffusion Models**|cs.LG, cond-mat.dis-nn|[2612.45077v1](http://arxiv.org/abs/2612.45077v1)|null|
+|**2026-12-28**|**Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods**|cs.CL|[2612.45034v1](http://arxiv.org/abs/2612.45034v1)|null|
 |**2026-12-28**|**Generative Multi-Objective Inverse Design of Thin-Walled Structures**|cs.LG, cs.CE|[2612.44093v1](http://arxiv.org/abs/2612.44093v1)|null|
 |**2026-12-27**|**Theory-Guided Encoding with Large Language Models for Fake Review Detection**|cs.CL|[2612.43753v1](http://arxiv.org/abs/2612.43753v1)|null|
 |**2026-12-25**|**Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer**|cs.LG, cs.MA, physics.soc-ph|[2612.42244v1](http://arxiv.org/abs/2612.42244v1)|null|
-|**2026-12-24**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|cs.AI, cs.CL|[2612.40984v1](http://arxiv.org/abs/2612.40984v1)|null|
+|**2026-12-24**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|cs.AI, cs.CL|[2612.40984v2](http://arxiv.org/abs/2612.40984v2)|null|
 |**2026-12-24**|**TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities**|cs.CL, cs.AI|[2612.40836v1](http://arxiv.org/abs/2612.40836v1)|null|
 |**2026-12-24**|**Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting**|eess.AS, cs.CL|[2612.40611v1](http://arxiv.org/abs/2612.40611v1)|null|
 |**2026-12-23**|**Design and Analysis of Nano Medical Foundation Models**|cs.AI|[2612.39824v1](http://arxiv.org/abs/2612.39824v1)|null|
@@ -74,12 +76,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-12-03**|**Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients**|cs.CL, cs.HC|[2612.06575v2](http://arxiv.org/abs/2612.06575v2)|null|
 |**2026-12-02**|**Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning**|cs.CL|[2612.03953v1](http://arxiv.org/abs/2612.03953v1)|null|
 |**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|cs.LG|[2612.02229v1](http://arxiv.org/abs/2612.02229v1)|null|
-|**2026-11-29**|**Mitigating Data Scarcity for Low-Resource Discourse Classification via Large Language Model-Driven Cross-Lingual Synthetic Generation**|cs.AI|[2611.39731v1](http://arxiv.org/abs/2611.39731v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-29**|**Mitigating Data Scarcity for Low-Resource Discourse Classification via Large Language Model-Driven Cross-Lingual Synthetic Generation**|cs.AI|[2611.39731v1](http://arxiv.org/abs/2611.39731v1)|null|
 |**2026-11-27**|**HistXLS: Cross-Lingual Text Summarization of Historical Documents**|cs.CL, cs.AI, cs.LG|[2611.37746v1](http://arxiv.org/abs/2611.37746v1)|null|
 |**2026-11-27**|**Lost in Translation, Found in Other Benchmarks: Cross-Task Transfer for Natural Language Inference**|cs.CL|[2611.37176v1](http://arxiv.org/abs/2611.37176v1)|null|
 |**2026-11-27**|**The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning**|cs.AI, cs.CL, cs.CR, cs.LG|[2611.37140v1](http://arxiv.org/abs/2611.37140v1)|null|
@@ -225,10 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-08**|**Fact over Fiction: Detection of Pathological Hallucinations in Sinhala-to-English Neural Machine Translation**|cs.CL|[2610.11389v1](http://arxiv.org/abs/2610.11389v1)|null|
 |**2026-10-08**|**Sample-Efficient Generative Conformal Prediction**|cs.LG, stat.ME|[2610.11349v1](http://arxiv.org/abs/2610.11349v1)|null|
 |**2026-10-08**|**Local Prototype Reconstruction for Text-Compatible Speech-to-LLM Bridge Pretraining**|cs.CL, cs.SD|[2610.11159v1](http://arxiv.org/abs/2610.11159v1)|null|
-|**2026-10-07**|**Large Language Models for Machine Translation Quality Annotation: Humans and Models Are Both Challenged**|cs.CL|[2610.10918v1](http://arxiv.org/abs/2610.10918v1)|null|
-|**2026-10-07**|**Document-Level Text Simplification in Estonian Using Large Language Models**|cs.CL|[2610.10378v1](http://arxiv.org/abs/2610.10378v1)|null|
 
-README omitted **628** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **630** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors

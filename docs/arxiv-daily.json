@@ -17815,26 +17815,27 @@
     },
     "2612.40984": {
       "id": "2612.40984",
-      "version": "2612.40984v1",
+      "version": "2612.40984v2",
       "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
       "authors": [
+        "Kai Cheng",
         "Hongyi Fu",
         "Bin Wen",
-        "Kai Cheng",
         "Haonan Fan",
         "Changyi Liu",
         "Zeyu Wang",
-        "Xuanyu Zheng"
+        "Xuanyu Zheng",
+        "Tingting Gao"
       ],
       "published": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "categories": [
         "cs.AI",
         "cs.CL"
       ],
       "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
-      "abs_url": "http://arxiv.org/abs/2612.40984v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40984v1",
+      "abs_url": "http://arxiv.org/abs/2612.40984v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.40984v2",
       "code_url": null
     },
     "2612.40836": {
@@ -17921,6 +17922,47 @@
       "abstract": "Generative modeling offers considerable promise for inverse design, but its application to engineering structures, particularly simultaneous control of multiple design objectives, remains insufficiently explored in the literature. Within this context, rigorous and systematic comparisons among generative and deterministic modeling approaches are also limited. In this work, we propose a generative multi-objective inverse design framework for thin-walled engineering structures based on flow matching with a component-token transformer backbone. Conditioned on multiple structural performance objectives and loading information, the framework generates diverse candidate designs. Independent high-fidelity evaluations demonstrate that flow matching substantially outperforms diffusion and deterministic regression in inverse design mapping, especially at low sampling-step counts. The framework further incorporates a forward deterministic model as a data augmentation tool, markedly improving model performance in data-scarce regimes commonly encountered in engineering practice. The forward model also serves as an evaluator for candidate screening and objective-weighted inverse design, allowing flexible prioritization of individual objectives.",
       "abs_url": "http://arxiv.org/abs/2612.44093v1",
       "pdf_url": "https://arxiv.org/pdf/2612.44093v1",
+      "code_url": null
+    },
+    "2612.45034": {
+      "id": "2612.45034",
+      "version": "2612.45034v1",
+      "title": "Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods",
+      "authors": [
+        "Oscar Sainz",
+        "Julen Etxaniz",
+        "Joseba Fernandez de Landa",
+        "Lukas Arana",
+        "Ekhi Azurmendi",
+        "Aitor Soroa",
+        "German Rigau"
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Large Language Models understand many low-resource languages to some extent but still struggle to generate them. Continual pre-training of instructed models narrows this gap for a single language, but extending one model to several languages still remains a challenge. Previous work has either studied merging alone or restricted itself to parameter-efficient training of small models evaluated only on benchmarks. Instead, we systematically compare merging, sequential, and joint adaptation under full-parameter training, across three Iberian languages with different resource levels (Basque, Galician, and Catalan), four model sizes from 2B to 32B parameters, and three evaluation axes: benchmarks, generation, and alignment. We find that joint adaptation is the most effective, a single model matches language-specific models on benchmarks and matches or outperforms them in translation. Sequential adaptation comes close, with little effect of the order in which languages are introduced, whereas merging can collapse at generation, a failure that benchmarks largely underestimate. All methods, however, reduce alignment in languages the original model already handled well.",
+      "abs_url": "http://arxiv.org/abs/2612.45034v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45034v1",
+      "code_url": null
+    },
+    "2612.45077": {
+      "id": "2612.45077",
+      "version": "2612.45077v1",
+      "title": "Generalization through Bayesian Prediction in Diffusion Models",
+      "authors": [
+        "Tomoei Takahashi"
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "cond-mat.dis-nn"
+      ],
+      "abstract": "Why diffusion models generalize from limited data is an intriguing and fundamental question in machine learning and in the statistical mechanical analysis of generative models. Recent analyses have identified conditions that favor generalization, including early stopping and low model complexity. Yet the underlying mechanism remains unclear. We propose that by implicitly learning the Bayesian predictive distribution, diffusion models can approach the true distribution even with relatively few training examples. We recast diffusion models in a Bayesian framework and use the replica method to derive the Bayes generalization loss analytically. Our calculation accounts for correlations between all pairs of time steps in the reverse diffusion process. We compare the model distribution, the Bayesian predictive distribution at the temperature that minimizes this loss, and the true distribution. We measure their pairwise distances using the root mean square of one-dimensional 2-Wasserstein distances along the principal axes of the training data. This measure satisfies the triangle inequality. During training, the model distribution approaches the Bayesian predictive distribution more rapidly than it approaches the true distribution. By closely approximating the predictive distribution, the model ultimately approaches the true distribution as well and thus generalizes. These findings suggest that learning the score field of the training data at multiple noise levels in a single run implicitly captures information about fluctuations across repeated training runs and thereby contributes to generalization.",
+      "abs_url": "http://arxiv.org/abs/2612.45077v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45077v1",
       "code_url": null
     }
   }
