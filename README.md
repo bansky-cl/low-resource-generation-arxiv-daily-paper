@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **830**
-- Recent 30 days: **54**
+- Total papers in JSON: **831**
+- Recent 30 days: **55**
 - Older than 30 days: **776**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,6 +22,7 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**Derivation-SQL: A Cost-Effective Graph-Based Framework for Text-to-SQL**|cs.AI|[2612.46600v1](http://arxiv.org/abs/2612.46600v1)|null|
 |**2026-12-28**|**Generalization through Bayesian Prediction in Diffusion Models**|cs.LG, cond-mat.dis-nn|[2612.45077v1](http://arxiv.org/abs/2612.45077v1)|null|
 |**2026-12-28**|**Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods**|cs.CL|[2612.45034v1](http://arxiv.org/abs/2612.45034v1)|null|
 |**2026-12-28**|**Generative Multi-Objective Inverse Design of Thin-Walled Structures**|cs.LG, cs.CE|[2612.44093v1](http://arxiv.org/abs/2612.44093v1)|null|
@@ -95,7 +96,7 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-11-23**|**Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning**|cs.LG|[2611.29950v1](http://arxiv.org/abs/2611.29950v1)|null|
 |**2026-11-22**|**Diversity in Unity, Theory in Practice: Hierarchical Multitask Benchmarks for Chinese Minority Languages**|cs.CL|[2611.29635v1](http://arxiv.org/abs/2611.29635v1)|null|
 |**2026-11-20**|**Model Carving: Training Transformers That Optimize Their Own Topology**|cs.LG, cs.AI|[2611.27962v1](http://arxiv.org/abs/2611.27962v1)|null|
-|**2026-11-20**|**PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks**|cs.CV, cs.AI, cs.CL, cs.LG|[2611.27521v2](http://arxiv.org/abs/2611.27521v2)|**[code](https://github.com/ghesil/pamuk_bench)**|
+|**2026-11-20**|**PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks**|cs.CV, cs.AI, cs.CL, cs.LG|[2611.27521v3](http://arxiv.org/abs/2611.27521v3)|**[code](https://github.com/ghesil/pamuk_bench)**|
 |**2026-11-20**|**Breaking the Barrier of Hard Samples: A Data-Centric Approach to Synthetic Data for Medical Tasks**|cs.LG|[2611.27511v1](http://arxiv.org/abs/2611.27511v1)|null|
 |**2026-11-20**|**ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification**|cs.CL, cs.LG|[2611.27421v2](http://arxiv.org/abs/2611.27421v2)|null|
 |**2026-11-19**|**Modeling Attributional Style at Scale: A Dataset and Analysis for Psychological Attribution Assessment and Reframing**|cs.CL, cs.AI, cs.CY|[2611.26900v1](http://arxiv.org/abs/2611.26900v1)|**[code](https://github.com/qzhou711/ASTD)**|
@@ -226,9 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-08**|**Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains**|cs.LG, cs.AI|[2610.11454v2](http://arxiv.org/abs/2610.11454v2)|null|
 |**2026-10-08**|**Fact over Fiction: Detection of Pathological Hallucinations in Sinhala-to-English Neural Machine Translation**|cs.CL|[2610.11389v1](http://arxiv.org/abs/2610.11389v1)|null|
 |**2026-10-08**|**Sample-Efficient Generative Conformal Prediction**|cs.LG, stat.ME|[2610.11349v1](http://arxiv.org/abs/2610.11349v1)|null|
-|**2026-10-08**|**Local Prototype Reconstruction for Text-Compatible Speech-to-LLM Bridge Pretraining**|cs.CL, cs.SD|[2610.11159v1](http://arxiv.org/abs/2610.11159v1)|null|
 
-README omitted **630** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **631** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors

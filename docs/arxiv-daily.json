@@ -16364,7 +16364,7 @@
     },
     "2611.27521": {
       "id": "2611.27521",
-      "version": "2611.27521v2",
+      "version": "2611.27521v3",
       "title": "PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks",
       "authors": [
         "Silviu-Florin Gheorghe",
@@ -16382,7 +16382,7 @@
         "Radu Tudor Ionescu"
       ],
       "published": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-29",
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -16390,8 +16390,8 @@
         "cs.LG"
       ],
       "abstract": "While vision-language models (VLMs) currently obtain notable results for highly-studied languages, e.g. English, they exhibit significant performance drops in certain low-resource languages, especially due to the lack of annotated datasets. To this end, we propose PaMuk-Bench, a novel parallel multilingual multitask benchmark for vision-language tasks. Our benchmark includes a set of over 10K curated English prompts that are translated into six languages: Arabic, Danish, French, Hindi, Italian, Romanian. Parallel translations, which are obtained via a semi-automatic process, along with accompanying generated and retrieved images enable the comparative development and evaluation of VLMs across a wide range of tasks: text-to-image generation, image captioning, content-based image retrieval, image generation difficulty estimation, image retrieval difficulty estimation. We empirically show that zero-shot English and multilingual pre-trained VLMs compare consistently worse than their fine-tuned counterparts, confirming that PaMuk-Bench is a valuable resource that can drastically reduce the language gap across a variety of VLM architectures and tasks. PaMuk-Bench is available at https://github.com/ghesil/pamuk_bench.",
-      "abs_url": "http://arxiv.org/abs/2611.27521v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.27521v2",
+      "abs_url": "http://arxiv.org/abs/2611.27521v3",
+      "pdf_url": "https://arxiv.org/pdf/2611.27521v3",
       "code_url": "https://github.com/ghesil/pamuk_bench"
     },
     "2611.27421": {
@@ -17963,6 +17963,26 @@
       "abstract": "Why diffusion models generalize from limited data is an intriguing and fundamental question in machine learning and in the statistical mechanical analysis of generative models. Recent analyses have identified conditions that favor generalization, including early stopping and low model complexity. Yet the underlying mechanism remains unclear. We propose that by implicitly learning the Bayesian predictive distribution, diffusion models can approach the true distribution even with relatively few training examples. We recast diffusion models in a Bayesian framework and use the replica method to derive the Bayes generalization loss analytically. Our calculation accounts for correlations between all pairs of time steps in the reverse diffusion process. We compare the model distribution, the Bayesian predictive distribution at the temperature that minimizes this loss, and the true distribution. We measure their pairwise distances using the root mean square of one-dimensional 2-Wasserstein distances along the principal axes of the training data. This measure satisfies the triangle inequality. During training, the model distribution approaches the Bayesian predictive distribution more rapidly than it approaches the true distribution. By closely approximating the predictive distribution, the model ultimately approaches the true distribution as well and thus generalizes. These findings suggest that learning the score field of the training data at multiple noise levels in a single run implicitly captures information about fluctuations across repeated training runs and thereby contributes to generalization.",
       "abs_url": "http://arxiv.org/abs/2612.45077v1",
       "pdf_url": "https://arxiv.org/pdf/2612.45077v1",
+      "code_url": null
+    },
+    "2612.46600": {
+      "id": "2612.46600",
+      "version": "2612.46600v1",
+      "title": "Derivation-SQL: A Cost-Effective Graph-Based Framework for Text-to-SQL",
+      "authors": [
+        "Junxiang Jiang",
+        "Longxu Sun",
+        "Xin Huang",
+        "Jianliang Xu"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Text-to-SQL enables users to query relational databases in natural language and has broad applications. However, existing retrieval approaches based on question semantics may ignore the derivation relationships among SQL queries. In contrast, structure-based approaches that use predicted SQL require an additional generation step, increasing inference cost. To address these issues, we propose Derivation-SQL, a cost-effective Text-to-SQL framework that uses SQL derivation graphs to retrieve structurally relevant examples directly from natural language questions. We first construct an SQL derivation graph (DG) by decomposing training SQL queries into subqueries and connecting queries through derivation relationships. This process also expands the pool of few-shot candidates. We then design a DG-based embedding network (DGE) that encodes text semantics and SQL derivation relationships. The network encodes examples offline and maps natural language questions to the same embedding space online. A tailored pipeline with improved prompts seamlessly integrates these components into an end-to-end solution. Experiments on BIRD and Spider show that Derivation-SQL achieves competitive execution accuracy with low token consumption, reaching a Pareto-optimal balance between accuracy and cost. With GPT-4o, Derivation-SQL achieves execution accuracy of 72.56% on BIRD-Dev, which costs less than half the token usage of other representative approaches.",
+      "abs_url": "http://arxiv.org/abs/2612.46600v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46600v1",
       "code_url": null
     }
   }
