@@ -7,7 +7,7 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 
 ![Monthly Trend](imgs/trend.png)
 
