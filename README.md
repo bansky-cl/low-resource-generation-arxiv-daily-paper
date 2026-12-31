@@ -7,15 +7,15 @@
 
 This repository tracks low-resource generation related papers from arXiv.
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 
 ![Monthly Trend](imgs/trend.png)
 
 ## Summary
 
 - Total papers in JSON: **833**
-- Recent 30 days: **57**
-- Older than 30 days: **776**
+- Recent 30 days: **56**
+- Older than 30 days: **777**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
 ## Recent 30 Days
@@ -78,12 +78,12 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-12-04**|**Speech-to-Text Translation for Swahili**|cs.AI, cs.CL|[2612.08323v1](http://arxiv.org/abs/2612.08323v1)|null|
 |**2026-12-03**|**Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients**|cs.CL, cs.HC|[2612.06575v2](http://arxiv.org/abs/2612.06575v2)|null|
 |**2026-12-02**|**Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning**|cs.CL|[2612.03953v1](http://arxiv.org/abs/2612.03953v1)|null|
-|**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|cs.LG|[2612.02229v1](http://arxiv.org/abs/2612.02229v1)|null|
 
 ## Older Than 30 Days
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|cs.LG|[2612.02229v1](http://arxiv.org/abs/2612.02229v1)|null|
 |**2026-11-29**|**Mitigating Data Scarcity for Low-Resource Discourse Classification via Large Language Model-Driven Cross-Lingual Synthetic Generation**|cs.AI|[2611.39731v1](http://arxiv.org/abs/2611.39731v1)|null|
 |**2026-11-27**|**HistXLS: Cross-Lingual Text Summarization of Historical Documents**|cs.CL, cs.AI, cs.LG|[2611.37746v1](http://arxiv.org/abs/2611.37746v1)|null|
 |**2026-11-27**|**Lost in Translation, Found in Other Benchmarks: Cross-Task Transfer for Natural Language Inference**|cs.CL|[2611.37176v1](http://arxiv.org/abs/2611.37176v1)|null|
