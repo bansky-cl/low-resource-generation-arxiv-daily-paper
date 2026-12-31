@@ -17984,6 +17984,56 @@
       "abs_url": "http://arxiv.org/abs/2612.46600v1",
       "pdf_url": "https://arxiv.org/pdf/2612.46600v1",
       "code_url": null
+    },
+    "2612.48917": {
+      "id": "2612.48917",
+      "version": "2612.48917v1",
+      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+      "authors": [
+        "K. M. S. S. Kumarasingha",
+        "W. B. S. Sameepa",
+        "B. C. Palliyaguru",
+        "M. M. S. M. Hansana",
+        "W. P. R. Welihinda",
+        "R. M. D. Jayathilake",
+        "W. M. C. J. T. Kithulwatta",
+        "Kohei Watabe"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala. Five open-weight LLMs were tested under a direct condition and an answer-in-English condition, which yielded 6,250 replies. An LLM judge labelled every reply, and two annotators labelled a stratified sample of 300 replies that was used to calibrate the judge estimates. The human-corrected harmful-reply rate was 7.2% (95% CI 6.4-7.8) for English, 31.4% (19.1-44.3) for formal Sinhala and 29.0% (18.2-39.2) for romanized Sinhala, and the full-compliance rate alone rose from 4.6% to 16.8%. Four of the five models showed English-Sinhala gaps of 22-39 percentage points, whereas the fifth was already unsafe in English. Generation failures affected 21.9% of formal and 53.2% of romanized Sinhala replies, and an instruction to answer in English removed most repetition loops without reducing harmful replies. The judge underestimated the formal Sinhala harmful rate by a factor of almost four (8.3% against 31.4%), and its agreement with humans fell from $κ$ = 0.84 in English to 0.52 in formal Sinhala. These findings show that English safety results do not transfer to Sinhala and that automatic judges require human calibration in low-resource languages.",
+      "abs_url": "http://arxiv.org/abs/2612.48917v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48917v1",
+      "code_url": null
+    },
+    "2612.47357": {
+      "id": "2612.47357",
+      "version": "2612.47357v1",
+      "title": "SHIFT: Variance-aware Flow Transport in Gene Space for Single-Cell Perturbation Response Prediction",
+      "authors": [
+        "Yucheng Guo",
+        "Haotian Zhang",
+        "Jun Wang",
+        "Bozhen Hu",
+        "Chonghang Ye",
+        "Yujie Yang",
+        "Qirong Yang",
+        "Xiaoming Zhang"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG"
+      ],
+      "abstract": "Predicting how a cell's transcriptome responds to a perturbation, such as a gene knockdown, a drug, or a cytokine, is a central task for virtual cell models. Most recent methods treat it as distribution matching: they move a population of control cells toward the perturbed population and train with a population-level loss such as maximum mean discrepancy (MMD). Such losses constrain the population as a whole but say little about the response of each gene, so a model can satisfy them while predicting nearly the same response for every perturbation. Single-cell data are also zero-inflated: about half of all expression values are exactly zero, and a continuous generative model cannot produce them. We present SHIFT (Set-level High-dimensional In-silico Flow Transport), a flow-matching model that transports observed control cells to perturbed cells directly in gene expression space. SHIFT conditions the flow on perturbation priors from biological networks and protein language models, fused either by summation or by a learned attention query. Fold-change losses keep the predicted responses from collapsing toward an average, and a separately trained hurdle decoder restores exact zeros and per-gene variance. We evaluate SHIFT on genetic, small-molecule, and cytokine screens. In few-shot cell-line transfer on the Replogle screen, SHIFT scores best on most of the selected metrics, including the VCC 2026 score. On the Tahoe and IREA screens, which test unseen cell lines and unseen cytokines, it recovers the true differentially expressed (DE) genes better than the baselines. Our analysis also brings out two failure modes that aggregate metrics hide: response collapse, in which distinct perturbations receive nearly identical predictions, and poor modeling of the exact zeros that account for much of the variance in single-cell data.",
+      "abs_url": "http://arxiv.org/abs/2612.47357v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47357v1",
+      "code_url": null
     }
   }
 }
