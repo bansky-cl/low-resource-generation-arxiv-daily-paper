@@ -13,8 +13,8 @@ This repository tracks low-resource generation related papers from arXiv.
 
 ## Summary
 
-- Total papers in JSON: **833**
-- Recent 30 days: **56**
+- Total papers in JSON: **834**
+- Recent 30 days: **57**
 - Older than 30 days: **777**
 - README display limit: **200** papers; extra papers stay in `docs/arxiv-daily.json`.
 
@@ -22,6 +22,7 @@ This repository tracks low-resource generation related papers from arXiv.
 
 |Date|Title|Categories|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure**|cs.CL, cs.AI, cs.CY|[2612.50644v1](http://arxiv.org/abs/2612.50644v1)|null|
 |**2026-12-30**|**SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala**|cs.AI, cs.CL|[2612.48917v1](http://arxiv.org/abs/2612.48917v1)|null|
 |**2026-12-29**|**Derivation-SQL: A Cost-Effective Graph-Based Framework for Text-to-SQL**|cs.AI|[2612.46600v1](http://arxiv.org/abs/2612.46600v1)|null|
 |**2026-12-28**|**Generalization through Bayesian Prediction in Diffusion Models**|cs.LG, cond-mat.dis-nn|[2612.45077v1](http://arxiv.org/abs/2612.45077v1)|null|
@@ -226,9 +227,8 @@ This repository tracks low-resource generation related papers from arXiv.
 |**2026-10-09**|**COFFEQA: Counterfactual-Guided Few-Shot Distillation for LLM Question Answering**|cs.CL, cs.AI, cs.LG|[2610.12837v1](http://arxiv.org/abs/2610.12837v1)|null|
 |**2026-10-08**|**STAPLE: Static Sparse Upcycling of Pretrained Checkpoints via Embedding Modules**|cs.LG|[2610.12599v1](http://arxiv.org/abs/2610.12599v1)|null|
 |**2026-10-08**|**Ambient Discrete Diffusion: Using the Wrong Data at the Right Time for Data Efficient Learning**|cs.LG|[2610.12340v2](http://arxiv.org/abs/2610.12340v2)|null|
-|**2026-10-08**|**Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains**|cs.LG, cs.AI|[2610.11454v2](http://arxiv.org/abs/2610.11454v2)|null|
 
-README omitted **633** older paper(s). See `docs/arxiv-daily.json` for the full archive.
+README omitted **634** older paper(s). See `docs/arxiv-daily.json` for the full archive.
 
 [contributors-shield]: https://img.shields.io/github/contributors/bansky-cl/low-resource-generation-arxiv-daily-paper.svg?style=for-the-badge
 [contributors-url]: https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper/graphs/contributors
